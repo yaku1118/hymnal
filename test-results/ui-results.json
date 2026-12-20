@@ -1,0 +1,14 @@
+{
+  "catalog": 506,
+  "search": true,
+  "render": true,
+  "half_step": true,
+  "reset": true,
+  "direct_key": true,
+  "favorite": true,
+  "print_pdf": true,
+  "replacement_refetch": true,
+  "357_warning": true,
+  "mobile_viewport": true,
+  "page_errors": []
+}
