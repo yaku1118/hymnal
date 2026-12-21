@@ -1,0 +1,4557 @@
+[
+  {
+    "number": 1,
+    "title": "聖哉真神Holy, Holy, Holy",
+    "old_number": "2",
+    "file": "scores/hymn_001.musicxml",
+    "originalKey": "D",
+    "fifths": 2,
+    "provisional": false
+  },
+  {
+    "number": 2,
+    "title": "在主寶座前Before Jehovah’s Awful Throne",
+    "old_number": "1",
+    "file": "scores/hymn_002.musicxml",
+    "originalKey": "D",
+    "fifths": 2,
+    "provisional": false
+  },
+  {
+    "number": 3,
+    "title": "同心聚集We Gather Together",
+    "old_number": "4",
+    "file": "scores/hymn_003.musicxml",
+    "originalKey": "C",
+    "fifths": 0,
+    "provisional": false
+  },
+  {
+    "number": 4,
+    "title": "敬拜真神O Worship the Lord",
+    "old_number": "3",
+    "file": "scores/hymn_004.musicxml",
+    "originalKey": "C",
+    "fifths": 0,
+    "provisional": false
+  },
+  {
+    "number": 5,
+    "title": "讚美上主Praise to the Lord",
+    "old_number": "5",
+    "file": "scores/hymn_005.musicxml",
+    "originalKey": "F",
+    "fifths": -1,
+    "provisional": false
+  },
+  {
+    "number": 6,
+    "title": "尊榮與讚美All Glory, Laud, and Honor",
+    "old_number": "6",
+    "file": "scores/hymn_006.musicxml",
+    "originalKey": "B♭",
+    "fifths": -2,
+    "provisional": false
+  },
+  {
+    "number": 7,
+    "title": "萬有之主Lord of All Being, Throned Afar",
+    "old_number": "13",
+    "file": "scores/hymn_007.musicxml",
+    "originalKey": "F",
+    "fifths": -1,
+    "provisional": false
+  },
+  {
+    "number": 8,
+    "title": "諸天敬拜Praise the Lord! You Heavens Adore Him",
+    "old_number": "",
+    "file": "scores/hymn_008.musicxml",
+    "originalKey": "F",
+    "fifths": -1,
+    "provisional": false
+  },
+  {
+    "number": 9,
+    "title": "我們來敬拜祢We Come, O Christ, to Thee",
+    "old_number": "",
+    "file": "scores/hymn_009.musicxml",
+    "originalKey": "D",
+    "fifths": 2,
+    "provisional": false
+  },
+  {
+    "number": 10,
+    "title": "歡樂鈴聲Now the Joyful Bells A-Ringing",
+    "old_number": "",
+    "file": "scores/hymn_010.musicxml",
+    "originalKey": "D",
+    "fifths": 2,
+    "provisional": false
+  },
+  {
+    "number": 11,
+    "title": "讚美上主榮耀Praise the Lord, His Glories Show",
+    "old_number": "",
+    "file": "scores/hymn_011.musicxml",
+    "originalKey": "F",
+    "fifths": -1,
+    "provisional": false
+  },
+  {
+    "number": 12,
+    "title": "榮歸天父To God Be the Glory",
+    "old_number": "211",
+    "file": "scores/hymn_012.musicxml",
+    "originalKey": "G",
+    "fifths": 1,
+    "provisional": false
+  },
+  {
+    "number": 13,
+    "title": "歡欣敬拜What Joy It Is To Worship Here",
+    "old_number": "",
+    "file": "scores/hymn_013.musicxml",
+    "originalKey": "G",
+    "fifths": 1,
+    "provisional": false
+  },
+  {
+    "number": 14,
+    "title": "歡欣感恩Rejoice, Ye Pure in Heart",
+    "old_number": "14",
+    "file": "scores/hymn_014.musicxml",
+    "originalKey": "F",
+    "fifths": -1,
+    "provisional": false
+  },
+  {
+    "number": 15,
+    "title": "敬拜恩主Lord , We Come Before Thee Now",
+    "old_number": "23",
+    "file": "scores/hymn_015.musicxml",
+    "originalKey": "F",
+    "fifths": -1,
+    "provisional": false
+  },
+  {
+    "number": 16,
+    "title": "快樂頌Joyful, Joyful, We Adore Thee",
+    "old_number": "16",
+    "file": "scores/hymn_016.musicxml",
+    "originalKey": "G",
+    "fifths": 1,
+    "provisional": false
+  },
+  {
+    "number": 17,
+    "title": "亞伯拉罕的神The God of Abraham Praise",
+    "old_number": "51",
+    "file": "scores/hymn_017.musicxml",
+    "originalKey": "G",
+    "fifths": 1,
+    "provisional": false
+  },
+  {
+    "number": 18,
+    "title": "我心稱頌天上君王Praise, My Soul, the King of Heaven",
+    "old_number": "",
+    "file": "scores/hymn_018.musicxml",
+    "originalKey": "D",
+    "fifths": 2,
+    "provisional": false
+  },
+  {
+    "number": 19,
+    "title": "創造主乃我王My Maker and My King",
+    "old_number": "47",
+    "file": "scores/hymn_019.musicxml",
+    "originalKey": "C",
+    "fifths": 0,
+    "provisional": false
+  },
+  {
+    "number": 20,
+    "title": "聖善主宰Holy, Holy, Holy",
+    "old_number": "",
+    "file": "scores/hymn_020.musicxml",
+    "originalKey": "E♭",
+    "fifths": -3,
+    "provisional": false
+  },
+  {
+    "number": 21,
+    "title": "讚美耶和華O Praise the Lord, All Ye Nations",
+    "old_number": "494",
+    "file": "scores/hymn_021.musicxml",
+    "originalKey": "F",
+    "fifths": -1,
+    "provisional": false
+  },
+  {
+    "number": 22,
+    "title": "齊來頌揚我主我王All Creatures of Our God and King",
+    "old_number": "",
+    "file": "scores/hymn_022.musicxml",
+    "originalKey": "D",
+    "fifths": 2,
+    "provisional": false
+  },
+  {
+    "number": 23,
+    "title": "主在錫安掌王權The Lord in Zion Reigneth",
+    "old_number": "48",
+    "file": "scores/hymn_023.musicxml",
+    "originalKey": "D",
+    "fifths": 2,
+    "provisional": false
+  },
+  {
+    "number": 24,
+    "title": "偉大的救主Our Great Savior",
+    "old_number": "",
+    "file": "scores/hymn_024.musicxml",
+    "originalKey": "F",
+    "fifths": -1,
+    "provisional": false
+  },
+  {
+    "number": 25,
+    "title": "歌頌主尊榮With Songs and Honors",
+    "old_number": "",
+    "file": "scores/hymn_025.musicxml",
+    "originalKey": "D",
+    "fifths": 2,
+    "provisional": false
+  },
+  {
+    "number": 26,
+    "title": "讚美上帝大君王Praise, O Praise Our God and King!",
+    "old_number": "12",
+    "file": "scores/hymn_026.musicxml",
+    "originalKey": "B♭",
+    "fifths": -2,
+    "provisional": false
+  },
+  {
+    "number": 27,
+    "title": "在恩主的面前O Thou in Whose Presence",
+    "old_number": "104",
+    "file": "scores/hymn_027.musicxml",
+    "originalKey": "C",
+    "fifths": 0,
+    "provisional": false
+  },
+  {
+    "number": 28,
+    "title": "讚美耶穌Praise Him! Praise Him!",
+    "old_number": "213",
+    "file": "scores/hymn_028.musicxml",
+    "originalKey": "G",
+    "fifths": 1,
+    "provisional": false
+  },
+  {
+    "number": 29,
+    "title": "美哉主耶穌Fairest Lord Jesus",
+    "old_number": "102",
+    "file": "scores/hymn_029.musicxml",
+    "originalKey": "E♭",
+    "fifths": -3,
+    "provisional": false
+  },
+  {
+    "number": 30,
+    "title": "大哉耶穌之名All Hail the Power of Jesus’ Name!",
+    "old_number": "105",
+    "file": "scores/hymn_030.musicxml",
+    "originalKey": "F",
+    "fifths": -1,
+    "provisional": false
+  },
+  {
+    "number": 31,
+    "title": "高舉十架Lift High the Cross",
+    "old_number": "",
+    "file": "scores/hymn_031.musicxml",
+    "originalKey": "C",
+    "fifths": 0,
+    "provisional": false
+  },
+  {
+    "number": 32,
+    "title": "主名流芳The Name of Jesus Is So Sweet",
+    "old_number": "216",
+    "file": "scores/hymn_032.musicxml",
+    "originalKey": "B♭",
+    "fifths": -2,
+    "provisional": false
+  },
+  {
+    "number": 33,
+    "title": "榮歸羔羊Worthy, Worthy, Is the Lamb",
+    "old_number": "106",
+    "file": "scores/hymn_033.musicxml",
+    "originalKey": "C",
+    "fifths": 0,
+    "provisional": false
+  },
+  {
+    "number": 34,
+    "title": "頌讚主聖名Blessed Be the Name",
+    "old_number": "",
+    "file": "scores/hymn_034.musicxml",
+    "originalKey": "A",
+    "fifths": 3,
+    "provisional": false
+  },
+  {
+    "number": 35,
+    "title": "我眼已見主榮光Mine Eyes Have Seen the Glory",
+    "old_number": "",
+    "file": "scores/hymn_035.musicxml",
+    "originalKey": "B♭",
+    "fifths": -2,
+    "provisional": false
+  },
+  {
+    "number": 36,
+    "title": "美哉聖名How Sweet the Name!",
+    "old_number": "94",
+    "file": "scores/hymn_036.musicxml",
+    "originalKey": "D",
+    "fifths": 2,
+    "provisional": false
+  },
+  {
+    "number": 37,
+    "title": "懇求真神臨格Come, Thou Almighty King",
+    "old_number": "9",
+    "file": "scores/hymn_037.musicxml",
+    "originalKey": "F",
+    "fifths": -1,
+    "provisional": false
+  },
+  {
+    "number": 38,
+    "title": "讚美真神We Praise Thee, O God",
+    "old_number": "19",
+    "file": "scores/hymn_038.musicxml",
+    "originalKey": "F",
+    "fifths": -1,
+    "provisional": false
+  },
+  {
+    "number": 39,
+    "title": "讚美三一真神Praise Ye the Father",
+    "old_number": "11",
+    "file": "scores/hymn_039.musicxml",
+    "originalKey": "A♭",
+    "fifths": -4,
+    "provisional": false
+  },
+  {
+    "number": 40,
+    "title": "眾聖頌讚Ye Watchers and Ye Holy Ones",
+    "old_number": "52",
+    "file": "scores/hymn_040.musicxml",
+    "originalKey": "D",
+    "fifths": 2,
+    "provisional": false
+  },
+  {
+    "number": 41,
+    "title": "讚美天上真神Father in Heaven",
+    "old_number": "492",
+    "file": "scores/hymn_041.musicxml",
+    "originalKey": "G",
+    "fifths": 1,
+    "provisional": false
+  },
+  {
+    "number": 42,
+    "title": "天父賜給我們的愛Behold, What Manner of Love",
+    "old_number": "",
+    "file": "scores/hymn_042.musicxml",
+    "originalKey": "D",
+    "fifths": 2,
+    "provisional": false
+  },
+  {
+    "number": 43,
+    "title": "天父兒女Children of the Heavenly Father",
+    "old_number": "",
+    "file": "scores/hymn_043.musicxml",
+    "originalKey": "D",
+    "fifths": 2,
+    "provisional": false
+  },
+  {
+    "number": 44,
+    "title": "主慈愛如河流God’s Free Mercy Streameth",
+    "old_number": "7",
+    "file": "scores/hymn_044.musicxml",
+    "originalKey": "D",
+    "fifths": 2,
+    "provisional": false
+  },
+  {
+    "number": 45,
+    "title": "神聖純愛Love Divine",
+    "old_number": "86",
+    "file": "scores/hymn_045.musicxml",
+    "originalKey": "A♭",
+    "fifths": -4,
+    "provisional": false
+  },
+  {
+    "number": 46,
+    "title": "最好朋友I’ve Found a Friend",
+    "old_number": "87",
+    "file": "scores/hymn_046.musicxml",
+    "originalKey": "A♭",
+    "fifths": -4,
+    "provisional": false
+  },
+  {
+    "number": 47,
+    "title": "至大神醫The Great Physician",
+    "old_number": "90",
+    "file": "scores/hymn_047.musicxml",
+    "originalKey": "D♭",
+    "fifths": -5,
+    "provisional": false
+  },
+  {
+    "number": 48,
+    "title": "救主衣袍My Lord Has Garments So Wondrous Fine",
+    "old_number": "91",
+    "file": "scores/hymn_048.musicxml",
+    "originalKey": "E♭",
+    "fifths": -3,
+    "provisional": false
+  },
+  {
+    "number": 49,
+    "title": "主愛愈久愈寶Of Jesus’ Love That Sought Me",
+    "old_number": "93",
+    "file": "scores/hymn_049.musicxml",
+    "originalKey": "A♭",
+    "fifths": -4,
+    "provisional": false
+  },
+  {
+    "number": 50,
+    "title": "上主慈愛無邊There’s Wideness",
+    "old_number": "45",
+    "file": "scores/hymn_050.musicxml",
+    "originalKey": "B♭",
+    "fifths": -2,
+    "provisional": false
+  },
+  {
+    "number": 51,
+    "title": "永不棄我的愛O Love That Wilt Not Let Me Go",
+    "old_number": "95",
+    "file": "scores/hymn_051.musicxml",
+    "originalKey": "G",
+    "fifths": 1,
+    "provisional": false
+  },
+  {
+    "number": 52,
+    "title": "耶穌，罪人奇妙良友Jesus, What a Friend for Sinners",
+    "old_number": "",
+    "file": "scores/hymn_052.musicxml",
+    "originalKey": "F",
+    "fifths": -1,
+    "provisional": false
+  },
+  {
+    "number": 53,
+    "title": "生命至寶Jesus Is All the World to Me",
+    "old_number": "215",
+    "file": "scores/hymn_053.musicxml",
+    "originalKey": "G",
+    "fifths": 1,
+    "provisional": false
+  },
+  {
+    "number": 54,
+    "title": "惟主使我心靈興奮All That Thrills My Soul",
+    "old_number": "",
+    "file": "scores/hymn_054.musicxml",
+    "originalKey": "B♭",
+    "fifths": -2,
+    "provisional": false
+  },
+  {
+    "number": 55,
+    "title": "真神之愛The Love of God",
+    "old_number": "484",
+    "file": "scores/hymn_055.musicxml",
+    "originalKey": "D",
+    "fifths": 2,
+    "provisional": false
+  },
+  {
+    "number": 56,
+    "title": "無人像耶穌這樣愛護我No One Ever Cared for Me Like Jesus",
+    "old_number": "",
+    "file": "scores/hymn_056.musicxml",
+    "originalKey": "C",
+    "fifths": 0,
+    "provisional": false
+  },
+  {
+    "number": 57,
+    "title": "奇妙中最奇妙The Wonder of It All",
+    "old_number": "",
+    "file": "scores/hymn_057.musicxml",
+    "originalKey": "B♭",
+    "fifths": -2,
+    "provisional": false
+  },
+  {
+    "number": 58,
+    "title": "歌唱耶穌慈愛I Will Sing of Jesus’ Love",
+    "old_number": "",
+    "file": "scores/hymn_058.musicxml",
+    "originalKey": "B♭",
+    "fifths": -2,
+    "provisional": false
+  },
+  {
+    "number": 59,
+    "title": "昨日，今日，直到永遠Yesterday, To-day, Forever",
+    "old_number": "",
+    "file": "scores/hymn_059.musicxml",
+    "originalKey": "A♭",
+    "fifths": -4,
+    "provisional": false
+  },
+  {
+    "number": 60,
+    "title": "主看顧嗎？Does Jesus Care?",
+    "old_number": "",
+    "file": "scores/hymn_060.musicxml",
+    "originalKey": "C",
+    "fifths": 0,
+    "provisional": false
+  },
+  {
+    "number": 61,
+    "title": "奇異恩典Amazing Grace",
+    "old_number": "",
+    "file": "scores/hymn_061.musicxml",
+    "originalKey": "F",
+    "fifths": -1,
+    "provisional": false
+  },
+  {
+    "number": 62,
+    "title": "奇妙恩典Marvelous Grace",
+    "old_number": "",
+    "file": "scores/hymn_062.musicxml",
+    "originalKey": "G",
+    "fifths": 1,
+    "provisional": false
+  },
+  {
+    "number": 63,
+    "title": "救主為你It Was for You",
+    "old_number": "",
+    "file": "scores/hymn_063.musicxml",
+    "originalKey": "F",
+    "fifths": -1,
+    "provisional": false
+  },
+  {
+    "number": 64,
+    "title": "耶穌奇妙的救恩Wonderful Grace of Jesus",
+    "old_number": "",
+    "file": "scores/hymn_064.musicxml",
+    "originalKey": "B♭",
+    "fifths": -2,
+    "provisional": false
+  },
+  {
+    "number": 65,
+    "title": "敬拜大君王O Worship the King",
+    "old_number": "50",
+    "file": "scores/hymn_065.musicxml",
+    "originalKey": "G",
+    "fifths": 1,
+    "provisional": false
+  },
+  {
+    "number": 66,
+    "title": "創造奇功The Spacious Firmament",
+    "old_number": "58",
+    "file": "scores/hymn_066.musicxml",
+    "originalKey": "G",
+    "fifths": 1,
+    "provisional": false
+  },
+  {
+    "number": 67,
+    "title": "這是天父世界This Is My Father’s World",
+    "old_number": "59",
+    "file": "scores/hymn_067.musicxml",
+    "originalKey": "D",
+    "fifths": 2,
+    "provisional": false
+  },
+  {
+    "number": 68,
+    "title": "頌主化功I Sing the Mighty Power",
+    "old_number": "60",
+    "file": "scores/hymn_068.musicxml",
+    "originalKey": "C",
+    "fifths": 0,
+    "provisional": false
+  },
+  {
+    "number": 69,
+    "title": "一切美物All Things Bright and Beautiful",
+    "old_number": "398",
+    "file": "scores/hymn_069.musicxml",
+    "originalKey": "G",
+    "fifths": 1,
+    "provisional": false
+  },
+  {
+    "number": 70,
+    "title": "祢真偉大How Great Thou Art",
+    "old_number": "",
+    "file": "scores/hymn_070.musicxml",
+    "originalKey": "B♭",
+    "fifths": -2,
+    "provisional": false
+  },
+  {
+    "number": 71,
+    "title": "冬去春來Spring Has Now Unwrapped the Flowers",
+    "old_number": "",
+    "file": "scores/hymn_071.musicxml",
+    "originalKey": "G",
+    "fifths": 1,
+    "provisional": false
+  },
+  {
+    "number": 72,
+    "title": "大能神蹟It Took a Miracle",
+    "old_number": "",
+    "file": "scores/hymn_072.musicxml",
+    "originalKey": "G",
+    "fifths": 1,
+    "provisional": false
+  },
+  {
+    "number": 73,
+    "title": "祢的信實廣大Great Is Thy Faithfulness",
+    "old_number": "",
+    "file": "scores/hymn_073.musicxml",
+    "originalKey": "D♭",
+    "fifths": -5,
+    "provisional": false
+  },
+  {
+    "number": 74,
+    "title": "千古保障O God, Our Help",
+    "old_number": "54",
+    "file": "scores/hymn_074.musicxml",
+    "originalKey": "C",
+    "fifths": 0,
+    "provisional": false
+  },
+  {
+    "number": 75,
+    "title": "天父顧念你God Will Take Care of You",
+    "old_number": "280",
+    "file": "scores/hymn_075.musicxml",
+    "originalKey": "B♭",
+    "fifths": -2,
+    "provisional": false
+  },
+  {
+    "number": 76,
+    "title": "普世歡騰Joy to the World",
+    "old_number": "108",
+    "file": "scores/hymn_076.musicxml",
+    "originalKey": "C",
+    "fifths": 0,
+    "provisional": false
+  },
+  {
+    "number": 77,
+    "title": "午夜歌聲It Came Upon The Midnight Clear",
+    "old_number": "61",
+    "file": "scores/hymn_077.musicxml",
+    "originalKey": "A",
+    "fifths": 3,
+    "provisional": false
+  },
+  {
+    "number": 78,
+    "title": "一輪明月The Moon and Stars聖誕歌",
+    "old_number": "62",
+    "file": "scores/hymn_078.musicxml",
+    "originalKey": "F",
+    "fifths": -1,
+    "provisional": false
+  },
+  {
+    "number": 79,
+    "title": "美哉小城O Little Town of Bethlehem",
+    "old_number": "63",
+    "file": "scores/hymn_079.musicxml",
+    "originalKey": "F",
+    "fifths": -1,
+    "provisional": false
+  },
+  {
+    "number": 80,
+    "title": "聖誕佳音The First Noel",
+    "old_number": "64",
+    "file": "scores/hymn_080.musicxml",
+    "originalKey": "C",
+    "fifths": 0,
+    "provisional": false
+  },
+  {
+    "number": 81,
+    "title": "新生王歌Hark! the Herald Angels Sing",
+    "old_number": "65",
+    "file": "scores/hymn_081.musicxml",
+    "originalKey": "F",
+    "fifths": -1,
+    "provisional": false
+  },
+  {
+    "number": 82,
+    "title": "平安夜Silent Night, Holy Night",
+    "old_number": "66",
+    "file": "scores/hymn_082.musicxml",
+    "originalKey": "B♭",
+    "fifths": -2,
+    "provisional": false
+  },
+  {
+    "number": 83,
+    "title": "齊來崇拜O Come, All Ye Faithful",
+    "old_number": "67",
+    "file": "scores/hymn_083.musicxml",
+    "originalKey": "G",
+    "fifths": 1,
+    "provisional": false
+  },
+  {
+    "number": 84,
+    "title": "博士獻禮We Three Kings of Orient",
+    "old_number": "68",
+    "file": "scores/hymn_084.musicxml",
+    "originalKey": "G",
+    "fifths": 1,
+    "provisional": false
+  },
+  {
+    "number": 85,
+    "title": "以馬內利來臨O Come, O Come, Emmanuel",
+    "old_number": "69",
+    "file": "scores/hymn_085.musicxml",
+    "originalKey": "G",
+    "fifths": 1,
+    "provisional": false
+  },
+  {
+    "number": 86,
+    "title": "馬槽歌Away in a Manger, No Crib for a Bed",
+    "old_number": "400",
+    "file": "scores/hymn_086.musicxml",
+    "originalKey": "F",
+    "fifths": -1,
+    "provisional": false
+  },
+  {
+    "number": 87,
+    "title": "在大衛城中Once in Royal David’s City",
+    "old_number": "401",
+    "file": "scores/hymn_087.musicxml",
+    "originalKey": "F",
+    "fifths": -1,
+    "provisional": false
+  },
+  {
+    "number": 88,
+    "title": "榮耀天軍Angels From the Realms of Glory",
+    "old_number": "",
+    "file": "scores/hymn_088.musicxml",
+    "originalKey": "B♭",
+    "fifths": -2,
+    "provisional": false
+  },
+  {
+    "number": 89,
+    "title": "到各山嶺去傳揚Go, Tell It on the Mountain",
+    "old_number": "",
+    "file": "scores/hymn_089.musicxml",
+    "originalKey": "F",
+    "fifths": -1,
+    "provisional": false
+  },
+  {
+    "number": 90,
+    "title": "小小聖嬰Infant Holy, Infant Lowly",
+    "old_number": "",
+    "file": "scores/hymn_090.musicxml",
+    "originalKey": "F",
+    "fifths": -1,
+    "provisional": false
+  },
+  {
+    "number": 91,
+    "title": "聖嬰孩基督已降生Now Is Born the Divine Christ Child",
+    "old_number": "",
+    "file": "scores/hymn_091.musicxml",
+    "originalKey": "F",
+    "fifths": -1,
+    "provisional": false
+  },
+  {
+    "number": 92,
+    "title": "祢曾離天堂Thou Didst Leave Thy Throne",
+    "old_number": "",
+    "file": "scores/hymn_092.musicxml",
+    "originalKey": "D",
+    "fifths": 2,
+    "provisional": false
+  },
+  {
+    "number": 93,
+    "title": "這位奇妙嬰孩是誰?What Child is This?",
+    "old_number": "",
+    "file": "scores/hymn_093.musicxml",
+    "originalKey": "G",
+    "fifths": 1,
+    "provisional": false
+  },
+  {
+    "number": 94,
+    "title": "天使歌聲穿雲霄Angels We Have Heard on High",
+    "old_number": "",
+    "file": "scores/hymn_094.musicxml",
+    "originalKey": "F",
+    "fifths": -1,
+    "provisional": false
+  },
+  {
+    "number": 95,
+    "title": "思想十架When I Survey the Wondrous Cross",
+    "old_number": "73",
+    "file": "scores/hymn_095.musicxml",
+    "originalKey": "F",
+    "fifths": -1,
+    "provisional": false
+  },
+  {
+    "number": 96,
+    "title": "思想十架When I Survey the Wondrous Cross",
+    "old_number": "74",
+    "file": "scores/hymn_096.musicxml",
+    "originalKey": "F",
+    "fifths": -1,
+    "provisional": false
+  },
+  {
+    "number": 97,
+    "title": "誇耀寶架In the Cross of Christ I Glory",
+    "old_number": "77",
+    "file": "scores/hymn_097.musicxml",
+    "originalKey": "B♭",
+    "fifths": -2,
+    "provisional": false
+  },
+  {
+    "number": 98,
+    "title": "在十架At the Cross",
+    "old_number": "",
+    "file": "scores/hymn_098.musicxml",
+    "originalKey": "E♭",
+    "fifths": -3,
+    "provisional": false
+  },
+  {
+    "number": 99,
+    "title": "主首受創O Sacred Head Now Wounded",
+    "old_number": "82",
+    "file": "scores/hymn_099.musicxml",
+    "originalKey": "C",
+    "fifths": 0,
+    "provisional": false
+  },
+  {
+    "number": 100,
+    "title": "願釘十架Nailed to the Cross",
+    "old_number": "79",
+    "file": "scores/hymn_100.musicxml",
+    "originalKey": "E♭",
+    "fifths": -3,
+    "provisional": false
+  },
+  {
+    "number": 101,
+    "title": "救主捨命Jesus Paid It All",
+    "old_number": "92",
+    "file": "scores/hymn_101.musicxml",
+    "originalKey": "D",
+    "fifths": 2,
+    "provisional": false
+  },
+  {
+    "number": 102,
+    "title": "古舊十架The Old Rugged Cross",
+    "old_number": "80",
+    "file": "scores/hymn_102.musicxml",
+    "originalKey": "A♭",
+    "fifths": -4,
+    "provisional": false
+  },
+  {
+    "number": 103,
+    "title": "主流寶血Alas! and Did My Saviour Bleed?",
+    "old_number": "76",
+    "file": "scores/hymn_103.musicxml",
+    "originalKey": "G",
+    "fifths": 1,
+    "provisional": false
+  },
+  {
+    "number": 104,
+    "title": "基督今復生Christ the Lord Is Risen Today",
+    "old_number": "83",
+    "file": "scores/hymn_104.musicxml",
+    "originalKey": "C",
+    "fifths": 0,
+    "provisional": false
+  },
+  {
+    "number": 105,
+    "title": "復活良辰The Day of Resurrection",
+    "old_number": "84",
+    "file": "scores/hymn_105.musicxml",
+    "originalKey": "A",
+    "fifths": 3,
+    "provisional": false
+  },
+  {
+    "number": 106,
+    "title": "哈利路亞！歌頌耶穌！Alleluia! Sing to Jesus!",
+    "old_number": "",
+    "file": "scores/hymn_106.musicxml",
+    "originalKey": "F",
+    "fifths": -1,
+    "provisional": false
+  },
+  {
+    "number": 107,
+    "title": "主在高天掌權Hail the Day That Sees Him Rise",
+    "old_number": "",
+    "file": "scores/hymn_107.musicxml",
+    "originalKey": "F",
+    "fifths": -1,
+    "provisional": false
+  },
+  {
+    "number": 108,
+    "title": "復活得勝主Thine Is the Glory",
+    "old_number": "",
+    "file": "scores/hymn_108.musicxml",
+    "originalKey": "E♭",
+    "fifths": -3,
+    "provisional": false
+  },
+  {
+    "number": 109,
+    "title": "光明天庭And Have the Bright Immensities",
+    "old_number": "",
+    "file": "scores/hymn_109.musicxml",
+    "originalKey": "F",
+    "fifths": -1,
+    "provisional": false
+  },
+  {
+    "number": 110,
+    "title": "永活之主I Serve a Risen Saviour",
+    "old_number": "217",
+    "file": "scores/hymn_110.musicxml",
+    "originalKey": "A♭",
+    "fifths": -4,
+    "provisional": false
+  },
+  {
+    "number": 111,
+    "title": "你曾預備?There’s a Great Day Coming",
+    "old_number": "455",
+    "file": "scores/hymn_111.musicxml",
+    "originalKey": "F",
+    "fifths": -1,
+    "provisional": false
+  },
+  {
+    "number": 112,
+    "title": "奇妙審判大日！Day of Judgment, Day of Wonders!",
+    "old_number": "",
+    "file": "scores/hymn_112.musicxml",
+    "originalKey": "B♭",
+    "fifths": -2,
+    "provisional": false
+  },
+  {
+    "number": 113,
+    "title": "耶穌將召萬民When Jesus Shall Gather the Nations",
+    "old_number": "454",
+    "file": "scores/hymn_113.musicxml",
+    "originalKey": "F",
+    "fifths": -1,
+    "provisional": false
+  },
+  {
+    "number": 114,
+    "title": "耶穌必定要再來Jesus Is Coming Again信徒須宣告",
+    "old_number": "113",
+    "file": "scores/hymn_114.musicxml",
+    "originalKey": "A",
+    "fifths": 3,
+    "provisional": false
+  },
+  {
+    "number": 115,
+    "title": "末日點名When the Roll Is Called Up Yonder",
+    "old_number": "115",
+    "file": "scores/hymn_115.musicxml",
+    "originalKey": "G",
+    "fifths": 1,
+    "provisional": false
+  },
+  {
+    "number": 116,
+    "title": "我們有盼望We Have This Hope",
+    "old_number": "",
+    "file": "scores/hymn_116.musicxml",
+    "originalKey": "A♭",
+    "fifths": -4,
+    "provisional": false
+  },
+  {
+    "number": 117,
+    "title": "可能在早晨It May Be at Morn",
+    "old_number": "117",
+    "file": "scores/hymn_117.musicxml",
+    "originalKey": "B♭",
+    "fifths": -2,
+    "provisional": false
+  },
+  {
+    "number": 118,
+    "title": "蒙召赴筵Called to the Feast",
+    "old_number": "118",
+    "file": "scores/hymn_118.musicxml",
+    "originalKey": "D",
+    "fifths": 2,
+    "provisional": false
+  },
+  {
+    "number": 119,
+    "title": "耶穌必快來The Lord Is Coming",
+    "old_number": "",
+    "file": "scores/hymn_119.musicxml",
+    "originalKey": "F",
+    "fifths": -1,
+    "provisional": false
+  },
+  {
+    "number": 120,
+    "title": "主將榮臨‘Tis Almost Time for the Lord to Come",
+    "old_number": "120",
+    "file": "scores/hymn_120.musicxml",
+    "originalKey": "D",
+    "fifths": 2,
+    "provisional": false
+  },
+  {
+    "number": 121,
+    "title": "主在門口The Coming King Is at the Door",
+    "old_number": "121",
+    "file": "scores/hymn_121.musicxml",
+    "originalKey": "F",
+    "fifths": -1,
+    "provisional": false
+  },
+  {
+    "number": 122,
+    "title": "久望耶穌Come,Thou Long Expected Jesus",
+    "old_number": "",
+    "file": "scores/hymn_122.musicxml",
+    "originalKey": "F",
+    "fifths": -1,
+    "provisional": false
+  },
+  {
+    "number": 123,
+    "title": "金色黎明之光Gleams of the Golden Morning",
+    "old_number": "",
+    "file": "scores/hymn_123.musicxml",
+    "originalKey": "F",
+    "fifths": -1,
+    "provisional": false
+  },
+  {
+    "number": 124,
+    "title": "末日回天家Heaven at Last",
+    "old_number": "124",
+    "file": "scores/hymn_124.musicxml",
+    "originalKey": "D",
+    "fifths": 2,
+    "provisional": false
+  },
+  {
+    "number": 125,
+    "title": "主必快來He's Coming Soon",
+    "old_number": "",
+    "file": "scores/hymn_125.musicxml",
+    "originalKey": "A♭",
+    "fifths": -4,
+    "provisional": false
+  },
+  {
+    "number": 126,
+    "title": "面對面見主Face to Face With Christ My Saviour",
+    "old_number": "205",
+    "file": "scores/hymn_126.musicxml",
+    "originalKey": "A♭",
+    "fifths": -4,
+    "provisional": false
+  },
+  {
+    "number": 127,
+    "title": "當傳揚福音Hail Him the King of Glory",
+    "old_number": "429",
+    "file": "scores/hymn_127.musicxml",
+    "originalKey": "A♭",
+    "fifths": -4,
+    "provisional": false
+  },
+  {
+    "number": 128,
+    "title": "在世我為客旅I’m but a Stranger Here",
+    "old_number": "472",
+    "file": "scores/hymn_128.musicxml",
+    "originalKey": "F",
+    "fifths": -1,
+    "provisional": false
+  },
+  {
+    "number": 129,
+    "title": "我們回天家Let Others Seek a Home Below",
+    "old_number": "473",
+    "file": "scores/hymn_129.musicxml",
+    "originalKey": "F",
+    "fifths": -1,
+    "provisional": false
+  },
+  {
+    "number": 130,
+    "title": "洪福之望I Saw One Weary",
+    "old_number": "344",
+    "file": "scores/hymn_130.musicxml",
+    "originalKey": "G",
+    "fifths": 1,
+    "provisional": false
+  },
+  {
+    "number": 131,
+    "title": "還有多遠?How Far From Home?",
+    "old_number": "475",
+    "file": "scores/hymn_131.musicxml",
+    "originalKey": "D",
+    "fifths": 2,
+    "provisional": false
+  },
+  {
+    "number": 132,
+    "title": "蒼茫群山Long Upon the Mountains",
+    "old_number": "",
+    "file": "scores/hymn_132.musicxml",
+    "originalKey": "F",
+    "fifths": -1,
+    "provisional": false
+  },
+  {
+    "number": 133,
+    "title": "永不再分散Never Part Again",
+    "old_number": "482",
+    "file": "scores/hymn_133.musicxml",
+    "originalKey": "D",
+    "fifths": 2,
+    "provisional": false
+  },
+  {
+    "number": 134,
+    "title": "天國佳音What Heavenly Music",
+    "old_number": "",
+    "file": "scores/hymn_134.musicxml",
+    "originalKey": "F",
+    "fifths": -1,
+    "provisional": false
+  },
+  {
+    "number": 135,
+    "title": "懇賜聖靈活火O for That Flame of Living Fire",
+    "old_number": "135",
+    "file": "scores/hymn_135.musicxml",
+    "originalKey": "A♭",
+    "fifths": -4,
+    "provisional": false
+  },
+  {
+    "number": 136,
+    "title": "聖靈引導Holy Spirit, Faithful Guide",
+    "old_number": "136",
+    "file": "scores/hymn_136.musicxml",
+    "originalKey": "G",
+    "fifths": 1,
+    "provisional": false
+  },
+  {
+    "number": 137,
+    "title": "聖靈充滿Hover O’er Me, Holy Spirit",
+    "old_number": "137",
+    "file": "scores/hymn_137.musicxml",
+    "originalKey": "F",
+    "fifths": -1,
+    "provisional": false
+  },
+  {
+    "number": 138,
+    "title": "聖靈歌May The Holy Spirit’s Sword",
+    "old_number": "134",
+    "file": "scores/hymn_138.musicxml",
+    "originalKey": "F",
+    "fifths": -1,
+    "provisional": false
+  },
+  {
+    "number": 139,
+    "title": "聖靈沛降Breathe on Me, Breath of God聖靈灌輸",
+    "old_number": "139",
+    "file": "scores/hymn_139.musicxml",
+    "originalKey": "C",
+    "fifths": 0,
+    "provisional": false
+  },
+  {
+    "number": 140,
+    "title": "聖靈神光Holy Spirit, Light Divine",
+    "old_number": "140",
+    "file": "scores/hymn_140.musicxml",
+    "originalKey": "A♭",
+    "fifths": -4,
+    "provisional": false
+  },
+  {
+    "number": 141,
+    "title": "上主之靈Spirit of  God",
+    "old_number": "",
+    "file": "scores/hymn_141.musicxml",
+    "originalKey": "B♭",
+    "fifths": -2,
+    "provisional": false
+  },
+  {
+    "number": 142,
+    "title": "主施鴻恩Lord, I Hear of Showers of Blessing",
+    "old_number": "142",
+    "file": "scores/hymn_142.musicxml",
+    "originalKey": "F",
+    "fifths": -1,
+    "provisional": false
+  },
+  {
+    "number": 143,
+    "title": "聖靈降臨Come, Holy Spirit",
+    "old_number": "141",
+    "file": "scores/hymn_143.musicxml",
+    "originalKey": "F",
+    "fifths": -1,
+    "provisional": false
+  },
+  {
+    "number": 144,
+    "title": "恩雨大降Showers of Blessing",
+    "old_number": "",
+    "file": "scores/hymn_144.musicxml",
+    "originalKey": "A♭",
+    "fifths": -4,
+    "provisional": false
+  },
+  {
+    "number": 145,
+    "title": "永生上主的聖靈Spirit of the Living God",
+    "old_number": "",
+    "file": "scores/hymn_145.musicxml",
+    "originalKey": "F",
+    "fifths": -1,
+    "provisional": false
+  },
+  {
+    "number": 146,
+    "title": "讓神兒子的愛圍繞你O Let The Son Of God Enfold You (Spirit Song)",
+    "old_number": "",
+    "file": "scores/hymn_146.musicxml",
+    "originalKey": "D",
+    "fifths": 2,
+    "provisional": false
+  },
+  {
+    "number": 147,
+    "title": "賜我聖經Give Me the Bible",
+    "old_number": "147",
+    "file": "scores/hymn_147.musicxml",
+    "originalKey": "G",
+    "fifths": 1,
+    "provisional": false
+  },
+  {
+    "number": 148,
+    "title": "聖經至寶Holy Bible, Book Divine",
+    "old_number": "148",
+    "file": "scores/hymn_148.musicxml",
+    "originalKey": "A♭",
+    "fifths": -4,
+    "provisional": false
+  },
+  {
+    "number": 149,
+    "title": "永生之餅Break Thou the Bread of Life",
+    "old_number": "145",
+    "file": "scores/hymn_149.musicxml",
+    "originalKey": "D",
+    "fifths": 2,
+    "provisional": false
+  },
+  {
+    "number": 150,
+    "title": "遵命有福Blessed Are They That Do",
+    "old_number": "452",
+    "file": "scores/hymn_150.musicxml",
+    "originalKey": "F",
+    "fifths": -1,
+    "provisional": false
+  },
+  {
+    "number": 151,
+    "title": "謹守十誡The Ten Commandments",
+    "old_number": "453",
+    "file": "scores/hymn_151.musicxml",
+    "originalKey": "B♭",
+    "fifths": -2,
+    "provisional": false
+  },
+  {
+    "number": 152,
+    "title": "耶穌慈聲呼召Jesus Is Tenderly Calling",
+    "old_number": "159",
+    "file": "scores/hymn_152.musicxml",
+    "originalKey": "B♭",
+    "fifths": -2,
+    "provisional": false
+  },
+  {
+    "number": 153,
+    "title": "勞苦罪人請速來Come, Ye Weary",
+    "old_number": "150",
+    "file": "scores/hymn_153.musicxml",
+    "originalKey": "G",
+    "fifths": 1,
+    "provisional": false
+  },
+  {
+    "number": 154,
+    "title": "我聽耶穌慈聲I Heard the Voice of Jesus Say",
+    "old_number": "154",
+    "file": "scores/hymn_154.musicxml",
+    "originalKey": "D",
+    "fifths": 2,
+    "provisional": false
+  },
+  {
+    "number": 155,
+    "title": "可曾計算代價?There’s a Line That Is Drawn",
+    "old_number": "155",
+    "file": "scores/hymn_155.musicxml",
+    "originalKey": "F",
+    "fifths": -1,
+    "provisional": false
+  },
+  {
+    "number": 156,
+    "title": "憂悶者可來Come, Ye Disconsolate",
+    "old_number": "151",
+    "file": "scores/hymn_156.musicxml",
+    "originalKey": "B♭",
+    "fifths": -2,
+    "provisional": false
+  },
+  {
+    "number": 157,
+    "title": "救主在等待The Savior Is Waiting",
+    "old_number": "",
+    "file": "scores/hymn_157.musicxml",
+    "originalKey": "F",
+    "fifths": -1,
+    "provisional": false
+  },
+  {
+    "number": 158,
+    "title": "如鳥振翅Flee as a Bird",
+    "old_number": "158",
+    "file": "scores/hymn_158.musicxml",
+    "originalKey": "F",
+    "fifths": -1,
+    "provisional": false
+  },
+  {
+    "number": 159,
+    "title": "我聽主聲歡迎I Hear Thy Welcome Voice",
+    "old_number": "152",
+    "file": "scores/hymn_159.musicxml",
+    "originalKey": "D",
+    "fifths": 2,
+    "provisional": false
+  },
+  {
+    "number": 160,
+    "title": "只要靠祂Only Trust Him",
+    "old_number": "160",
+    "file": "scores/hymn_160.musicxml",
+    "originalKey": "G",
+    "fifths": 1,
+    "provisional": false
+  },
+  {
+    "number": 161,
+    "title": "慈聲召我回家Softly and Tenderly",
+    "old_number": "161",
+    "file": "scores/hymn_161.musicxml",
+    "originalKey": "G",
+    "fifths": 1,
+    "provisional": false
+  },
+  {
+    "number": 162,
+    "title": "我為你捨我命I Gave My Life for Thee",
+    "old_number": "162",
+    "file": "scores/hymn_162.musicxml",
+    "originalKey": "A♭",
+    "fifths": -4,
+    "provisional": false
+  },
+  {
+    "number": 163,
+    "title": "門外有一位客人There’s a Stranger at the Door",
+    "old_number": "163",
+    "file": "scores/hymn_163.musicxml",
+    "originalKey": "B♭",
+    "fifths": -2,
+    "provisional": false
+  },
+  {
+    "number": 164,
+    "title": "天門敞開The Gate Ajar for Me",
+    "old_number": "164",
+    "file": "scores/hymn_164.musicxml",
+    "originalKey": "B♭",
+    "fifths": -2,
+    "provisional": false
+  },
+  {
+    "number": 165,
+    "title": "奇哉生命之道Wonderful Words of Life",
+    "old_number": "165",
+    "file": "scores/hymn_165.musicxml",
+    "originalKey": "F",
+    "fifths": -1,
+    "provisional": false
+  },
+  {
+    "number": 166,
+    "title": "你是否願接待耶穌Have You Any Room for Jesus",
+    "old_number": "",
+    "file": "scores/hymn_166.musicxml",
+    "originalKey": "B♭",
+    "fifths": -2,
+    "provisional": false
+  },
+  {
+    "number": 167,
+    "title": "開心門迎主Let Jesus Come Into Your Heart",
+    "old_number": "167",
+    "file": "scores/hymn_167.musicxml",
+    "originalKey": "A♭",
+    "fifths": -4,
+    "provisional": false
+  },
+  {
+    "number": 168,
+    "title": "當轉眼仰望耶穌Turn Your Eyes Upon Jesus",
+    "old_number": "",
+    "file": "scores/hymn_168.musicxml",
+    "originalKey": "F",
+    "fifths": -1,
+    "provisional": false
+  },
+  {
+    "number": 169,
+    "title": "一切獻於壇上Is Your All on the Altar?",
+    "old_number": "168",
+    "file": "scores/hymn_169.musicxml",
+    "originalKey": "E♭",
+    "fifths": -3,
+    "provisional": false
+  },
+  {
+    "number": 170,
+    "title": "耶穌呼召Jesus Calls Us",
+    "old_number": "170",
+    "file": "scores/hymn_170.musicxml",
+    "originalKey": "A♭",
+    "fifths": -4,
+    "provisional": false
+  },
+  {
+    "number": 171,
+    "title": "當告訴耶穌Tell It to Jesus",
+    "old_number": "",
+    "file": "scores/hymn_171.musicxml",
+    "originalKey": "A♭",
+    "fifths": -4,
+    "provisional": false
+  },
+  {
+    "number": 172,
+    "title": "速來就主While We Pray",
+    "old_number": "172",
+    "file": "scores/hymn_172.musicxml",
+    "originalKey": "D",
+    "fifths": 2,
+    "provisional": false
+  },
+  {
+    "number": 173,
+    "title": "慈愛牧者Jesus, the Loving Shepherd",
+    "old_number": "173",
+    "file": "scores/hymn_173.musicxml",
+    "originalKey": "F",
+    "fifths": -1,
+    "provisional": false
+  },
+  {
+    "number": 174,
+    "title": "跟隨我Follow Me",
+    "old_number": "",
+    "file": "scores/hymn_174.musicxml",
+    "originalKey": "D",
+    "fifths": 2,
+    "provisional": false
+  },
+  {
+    "number": 175,
+    "title": "應主聖召Whosoever Will",
+    "old_number": "179",
+    "file": "scores/hymn_175.musicxml",
+    "originalKey": "C",
+    "fifths": 0,
+    "provisional": false
+  },
+  {
+    "number": 176,
+    "title": "聞主過路Jesus of Nazareth Passeth By",
+    "old_number": "175",
+    "file": "scores/hymn_176.musicxml",
+    "originalKey": "F",
+    "fifths": -1,
+    "provisional": false
+  },
+  {
+    "number": 177,
+    "title": "變成雪白Though Your Sins Be as Scarlet",
+    "old_number": "177",
+    "file": "scores/hymn_177.musicxml",
+    "originalKey": "A♭",
+    "fifths": -4,
+    "provisional": false
+  },
+  {
+    "number": 178,
+    "title": "背祢十架Take Up Thy Cross",
+    "old_number": "178",
+    "file": "scores/hymn_178.musicxml",
+    "originalKey": "G",
+    "fifths": 1,
+    "provisional": false
+  },
+  {
+    "number": 179,
+    "title": "來就耶穌Just as I Am",
+    "old_number": "174",
+    "file": "scores/hymn_179.musicxml",
+    "originalKey": "D",
+    "fifths": 2,
+    "provisional": false
+  },
+  {
+    "number": 180,
+    "title": "我正回家Lord, I'm Coming Home",
+    "old_number": "180",
+    "file": "scores/hymn_180.musicxml",
+    "originalKey": "G",
+    "fifths": 1,
+    "provisional": false
+  },
+  {
+    "number": 181,
+    "title": "我來就主耶穌Jesus, I Come",
+    "old_number": "181",
+    "file": "scores/hymn_181.musicxml",
+    "originalKey": "G",
+    "fifths": 1,
+    "provisional": false
+  },
+  {
+    "number": 182,
+    "title": "萬古磐石Rock of Ages",
+    "old_number": "443",
+    "file": "scores/hymn_182.musicxml",
+    "originalKey": "B♭",
+    "fifths": -2,
+    "provisional": false
+  },
+  {
+    "number": 183,
+    "title": "來就十架I Am Coming to the Cross",
+    "old_number": "267",
+    "file": "scores/hymn_183.musicxml",
+    "originalKey": "F",
+    "fifths": -1,
+    "provisional": false
+  },
+  {
+    "number": 184,
+    "title": "我是罪魁Chief of Sinners",
+    "old_number": "184",
+    "file": "scores/hymn_184.musicxml",
+    "originalKey": "A♭",
+    "fifths": -4,
+    "provisional": false
+  },
+  {
+    "number": 185,
+    "title": "浪子回家Out in the Wilderness",
+    "old_number": "185",
+    "file": "scores/hymn_185.musicxml",
+    "originalKey": "A",
+    "fifths": 3,
+    "provisional": false
+  },
+  {
+    "number": 186,
+    "title": "無量仁慈Depth of Mercy!",
+    "old_number": "186",
+    "file": "scores/hymn_186.musicxml",
+    "originalKey": "F",
+    "fifths": -1,
+    "provisional": false
+  },
+  {
+    "number": 187,
+    "title": "尚未全認識主We Have Not Known Thee",
+    "old_number": "373",
+    "file": "scores/hymn_187.musicxml",
+    "originalKey": "D",
+    "fifths": 2,
+    "provisional": false
+  },
+  {
+    "number": 188,
+    "title": "天國鈴響Ring the Bells of Heaven",
+    "old_number": "188",
+    "file": "scores/hymn_188.musicxml",
+    "originalKey": "A♭",
+    "fifths": -4,
+    "provisional": false
+  },
+  {
+    "number": 189,
+    "title": "我已經決定I Have Decided",
+    "old_number": "",
+    "file": "scores/hymn_189.musicxml",
+    "originalKey": "D♭",
+    "fifths": -5,
+    "provisional": false
+  },
+  {
+    "number": 190,
+    "title": "因我已蒙救贖Since I Have Been Redeemed",
+    "old_number": "190",
+    "file": "scores/hymn_190.musicxml",
+    "originalKey": "F",
+    "fifths": -1,
+    "provisional": false
+  },
+  {
+    "number": 191,
+    "title": "耶穌寶血Nothing But the Blood",
+    "old_number": "191",
+    "file": "scores/hymn_191.musicxml",
+    "originalKey": "G",
+    "fifths": 1,
+    "provisional": false
+  },
+  {
+    "number": 192,
+    "title": "仰望十架There’s Life in a Look at the Sacred Cross",
+    "old_number": "192",
+    "file": "scores/hymn_192.musicxml",
+    "originalKey": "D",
+    "fifths": 2,
+    "provisional": false
+  },
+  {
+    "number": 193,
+    "title": "萬福根源Come, Thou Fount of Every Blessing",
+    "old_number": "193",
+    "file": "scores/hymn_193.musicxml",
+    "originalKey": "D",
+    "fifths": 2,
+    "provisional": false
+  },
+  {
+    "number": 194,
+    "title": "流血之泉There Is a Fountain",
+    "old_number": "100",
+    "file": "scores/hymn_194.musicxml",
+    "originalKey": "B♭",
+    "fifths": -2,
+    "provisional": false
+  },
+  {
+    "number": 195,
+    "title": "至寶佳音We Have Heard a Joyful Sound",
+    "old_number": "195",
+    "file": "scores/hymn_195.musicxml",
+    "originalKey": "F",
+    "fifths": -1,
+    "provisional": false
+  },
+  {
+    "number": 196,
+    "title": "奇妙故事O Listen to Our Wondrous Story",
+    "old_number": "",
+    "file": "scores/hymn_196.musicxml",
+    "originalKey": "B♭",
+    "fifths": -2,
+    "provisional": false
+  },
+  {
+    "number": 197,
+    "title": "公義審判之主When Thou, My Righteous Judge",
+    "old_number": "109",
+    "file": "scores/hymn_197.musicxml",
+    "originalKey": "C",
+    "fifths": 0,
+    "provisional": false
+  },
+  {
+    "number": 198,
+    "title": "看哪上帝羔羊Behold the Lamb of God",
+    "old_number": "",
+    "file": "scores/hymn_198.musicxml",
+    "originalKey": "D",
+    "fifths": 2,
+    "provisional": false
+  },
+  {
+    "number": 199,
+    "title": "得蒙救贖Redeemed!",
+    "old_number": "",
+    "file": "scores/hymn_199.musicxml",
+    "originalKey": "G",
+    "fifths": 1,
+    "provisional": false
+  },
+  {
+    "number": 200,
+    "title": "我蒙救贖Redeemed!",
+    "old_number": "",
+    "file": "scores/hymn_200.musicxml",
+    "originalKey": "E♭",
+    "fifths": -3,
+    "provisional": false
+  },
+  {
+    "number": 201,
+    "title": "救贖奇功What a Wonderful Saviour",
+    "old_number": "208",
+    "file": "scores/hymn_201.musicxml",
+    "originalKey": "D",
+    "fifths": 2,
+    "provisional": false
+  },
+  {
+    "number": 202,
+    "title": "寶血活泉The Cleansing Wave",
+    "old_number": "265",
+    "file": "scores/hymn_202.musicxml",
+    "originalKey": "D",
+    "fifths": 2,
+    "provisional": false
+  },
+  {
+    "number": 203,
+    "title": "寶血大權能Power in the Blood",
+    "old_number": "",
+    "file": "scores/hymn_203.musicxml",
+    "originalKey": "A",
+    "fifths": 3,
+    "provisional": false
+  },
+  {
+    "number": 204,
+    "title": "我要歌頌救贖恩主I Will Sing of My Redeemer",
+    "old_number": "",
+    "file": "scores/hymn_204.musicxml",
+    "originalKey": "G",
+    "fifths": 1,
+    "provisional": false
+  },
+  {
+    "number": 205,
+    "title": "天上榮耀充滿我的心靈Heaven Came Down and Glory Filled My Soul",
+    "old_number": "",
+    "file": "scores/hymn_205.musicxml",
+    "originalKey": "E♭",
+    "fifths": -3,
+    "provisional": false
+  },
+  {
+    "number": 206,
+    "title": "主尋亡羊The Ninety and Nine",
+    "old_number": "486",
+    "file": "scores/hymn_206.musicxml",
+    "originalKey": "F",
+    "fifths": -1,
+    "provisional": false
+  },
+  {
+    "number": 207,
+    "title": "歸家喜樂There Is Joy in Heaven",
+    "old_number": "477",
+    "file": "scores/hymn_207.musicxml",
+    "originalKey": "D",
+    "fifths": 2,
+    "provisional": false
+  },
+  {
+    "number": 208,
+    "title": "將有大喜樂O There’ll Be Joy",
+    "old_number": "201",
+    "file": "scores/hymn_208.musicxml",
+    "originalKey": "B♭",
+    "fifths": -2,
+    "provisional": false
+  },
+  {
+    "number": 209,
+    "title": "光明美地Sweet By and By",
+    "old_number": "130",
+    "file": "scores/hymn_209.musicxml",
+    "originalKey": "G",
+    "fifths": 1,
+    "provisional": false
+  },
+  {
+    "number": 210,
+    "title": "義者家鄉Home of the Soul",
+    "old_number": "131",
+    "file": "scores/hymn_210.musicxml",
+    "originalKey": "D",
+    "fifths": 2,
+    "provisional": false
+  },
+  {
+    "number": 211,
+    "title": "同聚在那河邊Shall We Gather at the River",
+    "old_number": "132",
+    "file": "scores/hymn_211.musicxml",
+    "originalKey": "D",
+    "fifths": 2,
+    "provisional": false
+  },
+  {
+    "number": 212,
+    "title": "福樂之地There Is a Happy Land",
+    "old_number": "196",
+    "file": "scores/hymn_212.musicxml",
+    "originalKey": "D",
+    "fifths": 2,
+    "provisional": false
+  },
+  {
+    "number": 213,
+    "title": "黃金之邦Jerusalem the Golden",
+    "old_number": "197",
+    "file": "scores/hymn_213.musicxml",
+    "originalKey": "C",
+    "fifths": 0,
+    "provisional": false
+  },
+  {
+    "number": 214,
+    "title": "美哉錫安Glorious Things of Thee Are Spoken",
+    "old_number": "198",
+    "file": "scores/hymn_214.musicxml",
+    "originalKey": "E♭",
+    "fifths": -3,
+    "provisional": false
+  },
+  {
+    "number": 215,
+    "title": "榮耀無比O That Will Be Glory",
+    "old_number": "202",
+    "file": "scores/hymn_215.musicxml",
+    "originalKey": "G",
+    "fifths": 1,
+    "provisional": false
+  },
+  {
+    "number": 216,
+    "title": "安樂家鄉Jerusalem, My Happy Home",
+    "old_number": "204",
+    "file": "scores/hymn_216.musicxml",
+    "originalKey": "D",
+    "fifths": 2,
+    "provisional": false
+  },
+  {
+    "number": 217,
+    "title": "榮美君王The King in His Beauty",
+    "old_number": "",
+    "file": "scores/hymn_217.musicxml",
+    "originalKey": "E",
+    "fifths": 4,
+    "provisional": false
+  },
+  {
+    "number": 218,
+    "title": "同往錫安Marching to Zion",
+    "old_number": "200",
+    "file": "scores/hymn_218.musicxml",
+    "originalKey": "F",
+    "fifths": -1,
+    "provisional": false
+  },
+  {
+    "number": 219,
+    "title": "將進天鄉Just Over the Mountains",
+    "old_number": "206",
+    "file": "scores/hymn_219.musicxml",
+    "originalKey": "C",
+    "fifths": 0,
+    "provisional": false
+  },
+  {
+    "number": 220,
+    "title": "福哉聖徒For All the Saints",
+    "old_number": "341",
+    "file": "scores/hymn_220.musicxml",
+    "originalKey": "F",
+    "fifths": -1,
+    "provisional": false
+  },
+  {
+    "number": 221,
+    "title": "我將看見大君王I Shall See the King",
+    "old_number": "",
+    "file": "scores/hymn_221.musicxml",
+    "originalKey": "A♭",
+    "fifths": -4,
+    "provisional": false
+  },
+  {
+    "number": 222,
+    "title": "榮美之山O the Beautiful Hills",
+    "old_number": "483",
+    "file": "scores/hymn_222.musicxml",
+    "originalKey": "G",
+    "fifths": 1,
+    "provisional": false
+  },
+  {
+    "number": 223,
+    "title": "在永恆光明美地No Night There",
+    "old_number": "490",
+    "file": "scores/hymn_223.musicxml",
+    "originalKey": "D",
+    "fifths": 2,
+    "provisional": false
+  },
+  {
+    "number": 224,
+    "title": "我今永遠屬祂Now I Belong to Jesus",
+    "old_number": "",
+    "file": "scores/hymn_224.musicxml",
+    "originalKey": "A♭",
+    "fifths": -4,
+    "provisional": false
+  },
+  {
+    "number": 225,
+    "title": "快來擁祂為王Crown Him With Many Crowns",
+    "old_number": "99",
+    "file": "scores/hymn_225.musicxml",
+    "originalKey": "D",
+    "fifths": 2,
+    "provisional": false
+  },
+  {
+    "number": 226,
+    "title": "歡欣，主為君王Rejoice, the Lord Is King",
+    "old_number": "",
+    "file": "scores/hymn_226.musicxml",
+    "originalKey": "C",
+    "fifths": 0,
+    "provisional": false
+  },
+  {
+    "number": 227,
+    "title": "敞開心門Lift Up Your Heads",
+    "old_number": "",
+    "file": "scores/hymn_227.musicxml",
+    "originalKey": "A",
+    "fifths": 3,
+    "provisional": false
+  },
+  {
+    "number": 228,
+    "title": "頌主作王Hark! Ten Thousand Harps and Voices",
+    "old_number": "",
+    "file": "scores/hymn_228.musicxml",
+    "originalKey": "F",
+    "fifths": -1,
+    "provisional": false
+  },
+  {
+    "number": 229,
+    "title": "教會基礎The Church's One Foundation",
+    "old_number": "413",
+    "file": "scores/hymn_229.musicxml",
+    "originalKey": "D",
+    "fifths": 2,
+    "provisional": false
+  },
+  {
+    "number": 230,
+    "title": "信徒團結Blest Be the Tie That Binds教友團結",
+    "old_number": "415",
+    "file": "scores/hymn_230.musicxml",
+    "originalKey": "F",
+    "fifths": -1,
+    "provisional": false
+  },
+  {
+    "number": 231,
+    "title": "愛中契合In Christ There Is No East nor West",
+    "old_number": "417",
+    "file": "scores/hymn_231.musicxml",
+    "originalKey": "D",
+    "fifths": 2,
+    "provisional": false
+  },
+  {
+    "number": 232,
+    "title": "聽從基督號令Go Forth, Go Forth With Christ",
+    "old_number": "",
+    "file": "scores/hymn_232.musicxml",
+    "originalKey": "C",
+    "fifths": 0,
+    "provisional": false
+  },
+  {
+    "number": 233,
+    "title": "高揚福音號聲Blow the Trumpet",
+    "old_number": "309",
+    "file": "scores/hymn_233.musicxml",
+    "originalKey": "A♭",
+    "fifths": -4,
+    "provisional": false
+  },
+  {
+    "number": 234,
+    "title": "高舉救主Lift Him Up",
+    "old_number": "303",
+    "file": "scores/hymn_234.musicxml",
+    "originalKey": "E♭",
+    "fifths": -3,
+    "provisional": false
+  },
+  {
+    "number": 235,
+    "title": "快來收莊稼O Where Are the Reapers?",
+    "old_number": "310",
+    "file": "scores/hymn_235.musicxml",
+    "originalKey": "G",
+    "fifths": 1,
+    "provisional": false
+  },
+  {
+    "number": 236,
+    "title": "禾捆收回家Sowing in the Morning",
+    "old_number": "311",
+    "file": "scores/hymn_236.musicxml",
+    "originalKey": "B♭",
+    "fifths": -2,
+    "provisional": false
+  },
+  {
+    "number": 237,
+    "title": "佳美腳蹤How Beauteous Are Their Feet",
+    "old_number": "",
+    "file": "scores/hymn_237.musicxml",
+    "originalKey": "F",
+    "fifths": -1,
+    "provisional": false
+  },
+  {
+    "number": 238,
+    "title": "盡力救人Rescue the Perishing",
+    "old_number": "313",
+    "file": "scores/hymn_238.musicxml",
+    "originalKey": "B♭",
+    "fifths": -2,
+    "provisional": false
+  },
+  {
+    "number": 239,
+    "title": "尋找失喪者Seeking the Lost",
+    "old_number": "",
+    "file": "scores/hymn_239.musicxml",
+    "originalKey": "A♭",
+    "fifths": -4,
+    "provisional": false
+  },
+  {
+    "number": 240,
+    "title": "到遙遠地方To the Regions Beyond",
+    "old_number": "",
+    "file": "scores/hymn_240.musicxml",
+    "originalKey": "A",
+    "fifths": 3,
+    "provisional": false
+  },
+  {
+    "number": 241,
+    "title": "主的僕人Ye Servants of the Lord",
+    "old_number": "323",
+    "file": "scores/hymn_241.musicxml",
+    "originalKey": "C",
+    "fifths": 0,
+    "provisional": false
+  },
+  {
+    "number": 242,
+    "title": "天父發恩光Brightly Beams Our Father’s Mercy",
+    "old_number": "318",
+    "file": "scores/hymn_242.musicxml",
+    "originalKey": "A",
+    "fifths": 3,
+    "provisional": false
+  },
+  {
+    "number": 243,
+    "title": "永生之主Eternal God, Whose Power Upholds",
+    "old_number": "",
+    "file": "scores/hymn_243.musicxml",
+    "originalKey": "F",
+    "fifths": -1,
+    "provisional": false
+  },
+  {
+    "number": 244,
+    "title": "拋救生繩Throw Out the Life Line",
+    "old_number": "314",
+    "file": "scores/hymn_244.musicxml",
+    "originalKey": "F",
+    "fifths": -1,
+    "provisional": false
+  },
+  {
+    "number": 245,
+    "title": "基督救世Christ for the World",
+    "old_number": "422",
+    "file": "scores/hymn_245.musicxml",
+    "originalKey": "F",
+    "fifths": -1,
+    "provisional": false
+  },
+  {
+    "number": 246,
+    "title": "請聽牧長慈聲Hark! ’Tis the Shepherd’s Voice I Hear",
+    "old_number": "315",
+    "file": "scores/hymn_246.musicxml",
+    "originalKey": "G",
+    "fifths": 1,
+    "provisional": false
+  },
+  {
+    "number": 247,
+    "title": "莊稼已熟Far and Near the Fields Are Teeming",
+    "old_number": "423",
+    "file": "scores/hymn_247.musicxml",
+    "originalKey": "F",
+    "fifths": -1,
+    "provisional": false
+  },
+  {
+    "number": 248,
+    "title": "趕快工作Work, for the Night Is Coming",
+    "old_number": "425",
+    "file": "scores/hymn_248.musicxml",
+    "originalKey": "E♭",
+    "fifths": -3,
+    "provisional": false
+  },
+  {
+    "number": 249,
+    "title": "主將復臨Lord, There Is Work to Be Done",
+    "old_number": "430",
+    "file": "scores/hymn_249.musicxml",
+    "originalKey": "C",
+    "fifths": 0,
+    "provisional": false
+  },
+  {
+    "number": 250,
+    "title": "我在此請差遣我Hark! The Voice of Jesus Calling",
+    "old_number": "426",
+    "file": "scores/hymn_250.musicxml",
+    "originalKey": "D♭",
+    "fifths": -5,
+    "provisional": false
+  },
+  {
+    "number": 251,
+    "title": "送恩光Send the Light",
+    "old_number": "427",
+    "file": "scores/hymn_251.musicxml",
+    "originalKey": "G",
+    "fifths": 1,
+    "provisional": false
+  },
+  {
+    "number": 252,
+    "title": "勤勞工作To the Work! To the Work!",
+    "old_number": "428",
+    "file": "scores/hymn_252.musicxml",
+    "originalKey": "E♭",
+    "fifths": -3,
+    "provisional": false
+  },
+  {
+    "number": 253,
+    "title": "歡迎安息聖日臨Welcome, Welcome, Day of Rest",
+    "old_number": "432",
+    "file": "scores/hymn_253.musicxml",
+    "originalKey": "G",
+    "fifths": 1,
+    "provisional": false
+  },
+  {
+    "number": 254,
+    "title": "每位學員All My Class",
+    "old_number": "312",
+    "file": "scores/hymn_254.musicxml",
+    "originalKey": "F",
+    "fifths": -1,
+    "provisional": false
+  },
+  {
+    "number": 255,
+    "title": "歡迎光明之晨Welcome, Delightful Morn",
+    "old_number": "435",
+    "file": "scores/hymn_255.musicxml",
+    "originalKey": "F",
+    "fifths": -1,
+    "provisional": false
+  },
+  {
+    "number": 256,
+    "title": "歡樂安息日O Day of Rest and Gladness",
+    "old_number": "436",
+    "file": "scores/hymn_256.musicxml",
+    "originalKey": "E♭",
+    "fifths": -3,
+    "provisional": false
+  },
+  {
+    "number": 257,
+    "title": "創造之主God of Creation",
+    "old_number": "438",
+    "file": "scores/hymn_257.musicxml",
+    "originalKey": "A♭",
+    "fifths": -4,
+    "provisional": false
+  },
+  {
+    "number": 258,
+    "title": "平安又到主聖日Safely Through Another Week",
+    "old_number": "437",
+    "file": "scores/hymn_258.musicxml",
+    "originalKey": "F",
+    "fifths": -1,
+    "provisional": false
+  },
+  {
+    "number": 259,
+    "title": "莫忘記安息日Don’t Forget the Sabbath",
+    "old_number": "442",
+    "file": "scores/hymn_259.musicxml",
+    "originalKey": "B♭",
+    "fifths": -2,
+    "provisional": false
+  },
+  {
+    "number": 260,
+    "title": "愛主聖日We Love Thy Sabbath, Lord",
+    "old_number": "",
+    "file": "scores/hymn_260.musicxml",
+    "originalKey": "F",
+    "fifths": -1,
+    "provisional": false
+  },
+  {
+    "number": 261,
+    "title": "受主祝福差遣Sent Forth by God's Blessing",
+    "old_number": "",
+    "file": "scores/hymn_261.musicxml",
+    "originalKey": "F",
+    "fifths": -1,
+    "provisional": false
+  },
+  {
+    "number": 262,
+    "title": "耶穌邀請聖民Jesus Invites His Saints",
+    "old_number": "",
+    "file": "scores/hymn_262.musicxml",
+    "originalKey": "G",
+    "fifths": 1,
+    "provisional": false
+  },
+  {
+    "number": 263,
+    "title": "巍巍聖堂How Pleasant, How Divinely Fair",
+    "old_number": "25",
+    "file": "scores/hymn_263.musicxml",
+    "originalKey": "B♭",
+    "fifths": -2,
+    "provisional": false
+  },
+  {
+    "number": 264,
+    "title": "平安殿宇O Thou Whose Own Vast Temple Stands",
+    "old_number": "463",
+    "file": "scores/hymn_264.musicxml",
+    "originalKey": "E♭",
+    "fifths": -3,
+    "provisional": false
+  },
+  {
+    "number": 265,
+    "title": "清晨頌主Lord, in the Morning",
+    "old_number": "29",
+    "file": "scores/hymn_265.musicxml",
+    "originalKey": "F",
+    "fifths": -1,
+    "provisional": false
+  },
+  {
+    "number": 266,
+    "title": "晨禱A Morning Prayer",
+    "old_number": "34",
+    "file": "scores/hymn_266.musicxml",
+    "originalKey": "G",
+    "fifths": 1,
+    "provisional": false
+  },
+  {
+    "number": 267,
+    "title": "頌揚基督When Morning Gilds the Skies",
+    "old_number": "31",
+    "file": "scores/hymn_267.musicxml",
+    "originalKey": "B♭",
+    "fifths": -2,
+    "provisional": false
+  },
+  {
+    "number": 268,
+    "title": "破曉Morning Has Broken",
+    "old_number": "",
+    "file": "scores/hymn_268.musicxml",
+    "originalKey": "C",
+    "fifths": 0,
+    "provisional": false
+  },
+  {
+    "number": 269,
+    "title": "夕陽西沉Day Is Dying in the West",
+    "old_number": "39",
+    "file": "scores/hymn_269.musicxml",
+    "originalKey": "F",
+    "fifths": -1,
+    "provisional": false
+  },
+  {
+    "number": 270,
+    "title": "求主同居Abide With Me",
+    "old_number": "38",
+    "file": "scores/hymn_270.musicxml",
+    "originalKey": "E♭",
+    "fifths": -3,
+    "provisional": false
+  },
+  {
+    "number": 271,
+    "title": "向主呈獻We Give Thee But Thine Own",
+    "old_number": "449",
+    "file": "scores/hymn_271.musicxml",
+    "originalKey": "G",
+    "fifths": 1,
+    "provisional": false
+  },
+  {
+    "number": 272,
+    "title": "奉獻詩Bless Thou the Gifts",
+    "old_number": "",
+    "file": "scores/hymn_272.musicxml",
+    "originalKey": "G",
+    "fifths": 1,
+    "provisional": false
+  },
+  {
+    "number": 273,
+    "title": "樂意奉獻Freely Give慷慨施捨",
+    "old_number": "450",
+    "file": "scores/hymn_273.musicxml",
+    "originalKey": "C",
+    "fifths": 0,
+    "provisional": false
+  },
+  {
+    "number": 274,
+    "title": "主的什一The Lord’s Tithe",
+    "old_number": "451",
+    "file": "scores/hymn_274.musicxml",
+    "originalKey": "C",
+    "fifths": 0,
+    "provisional": false
+  },
+  {
+    "number": 275,
+    "title": "耶穌珍寶Jewels",
+    "old_number": "393",
+    "file": "scores/hymn_275.musicxml",
+    "originalKey": "D",
+    "fifths": 2,
+    "provisional": false
+  },
+  {
+    "number": 276,
+    "title": "自幼尋求主I Will Early Seek the Saviour",
+    "old_number": "392",
+    "file": "scores/hymn_276.musicxml",
+    "originalKey": "A♭",
+    "fifths": -4,
+    "provisional": false
+  },
+  {
+    "number": 277,
+    "title": "耶穌愛我Jesus Loves Me",
+    "old_number": "397",
+    "file": "scores/hymn_277.musicxml",
+    "originalKey": "C",
+    "fifths": 0,
+    "provisional": false
+  },
+  {
+    "number": 278,
+    "title": "我真歡樂I Am So Glad That Our Father in Heaven",
+    "old_number": "394",
+    "file": "scores/hymn_278.musicxml",
+    "originalKey": "G",
+    "fifths": 1,
+    "provisional": false
+  },
+  {
+    "number": 279,
+    "title": "主愛小孩Jesus Loved Each Little Child",
+    "old_number": "395",
+    "file": "scores/hymn_279.musicxml",
+    "originalKey": "F",
+    "fifths": -1,
+    "provisional": false
+  },
+  {
+    "number": 280,
+    "title": "愛能使我們快樂‘Tis Love That Makes Us Happy",
+    "old_number": "396",
+    "file": "scores/hymn_280.musicxml",
+    "originalKey": "A♭",
+    "fifths": -4,
+    "provisional": false
+  },
+  {
+    "number": 281,
+    "title": "主也愛我God Sees the Little Sparrow Fall",
+    "old_number": "399",
+    "file": "scores/hymn_281.musicxml",
+    "originalKey": "F",
+    "fifths": -1,
+    "provisional": false
+  },
+  {
+    "number": 282,
+    "title": "主是愛Praise Him, All Ye Little Children",
+    "old_number": "404",
+    "file": "scores/hymn_282.musicxml",
+    "originalKey": "D",
+    "fifths": 2,
+    "provisional": false
+  },
+  {
+    "number": 283,
+    "title": "甜蜜的家Home, Sweet Home",
+    "old_number": "386",
+    "file": "scores/hymn_283.musicxml",
+    "originalKey": "D",
+    "fifths": 2,
+    "provisional": false
+  },
+  {
+    "number": 284,
+    "title": "家中若有愛Love at Home",
+    "old_number": "",
+    "file": "scores/hymn_284.musicxml",
+    "originalKey": "F",
+    "fifths": -1,
+    "provisional": false
+  },
+  {
+    "number": 285,
+    "title": "樂哉家庭Happy the Home",
+    "old_number": "388",
+    "file": "scores/hymn_285.musicxml",
+    "originalKey": "G",
+    "fifths": 1,
+    "provisional": false
+  },
+  {
+    "number": 286,
+    "title": "求領兒女歸主Lead Them, My God, to Thee",
+    "old_number": "387",
+    "file": "scores/hymn_286.musicxml",
+    "originalKey": "F",
+    "fifths": -1,
+    "provisional": false
+  },
+  {
+    "number": 287,
+    "title": "完美愛情O Perfect Love",
+    "old_number": "391",
+    "file": "scores/hymn_287.musicxml",
+    "originalKey": "D",
+    "fifths": 2,
+    "provisional": false
+  },
+  {
+    "number": 288,
+    "title": "主恩深廣The Grace of God Unbounded Is",
+    "old_number": "465",
+    "file": "scores/hymn_288.musicxml",
+    "originalKey": "G",
+    "fifths": 1,
+    "provisional": false
+  },
+  {
+    "number": 289,
+    "title": "新歲初臨The Old Year Past, the New Year Comes",
+    "old_number": "466",
+    "file": "scores/hymn_289.musicxml",
+    "originalKey": "B♭",
+    "fifths": -2,
+    "provisional": false
+  },
+  {
+    "number": 290,
+    "title": "必須決定Once to Every Man and Nation",
+    "old_number": "458",
+    "file": "scores/hymn_290.musicxml",
+    "originalKey": "A♭",
+    "fifths": -4,
+    "provisional": false
+  },
+  {
+    "number": 291,
+    "title": "為國祈禱God of Our Fathers Whose Almighty Hand",
+    "old_number": "457",
+    "file": "scores/hymn_291.musicxml",
+    "originalKey": "E♭",
+    "fifths": -3,
+    "provisional": false
+  },
+  {
+    "number": 292,
+    "title": "願主同在God Be With You",
+    "old_number": "468",
+    "file": "scores/hymn_292.musicxml",
+    "originalKey": "B♭",
+    "fifths": -2,
+    "provisional": false
+  },
+  {
+    "number": 293,
+    "title": "幽暗時辰Dark Is the Hour",
+    "old_number": "470",
+    "file": "scores/hymn_293.musicxml",
+    "originalKey": "F",
+    "fifths": -1,
+    "provisional": false
+  },
+  {
+    "number": 294,
+    "title": "世上城邑Heavenly Home",
+    "old_number": "203",
+    "file": "scores/hymn_294.musicxml",
+    "originalKey": "F",
+    "fifths": -1,
+    "provisional": false
+  },
+  {
+    "number": 295,
+    "title": "我有一好友I Have a Friend So Precious",
+    "old_number": "88",
+    "file": "scores/hymn_295.musicxml",
+    "originalKey": "F",
+    "fifths": -1,
+    "provisional": false
+  },
+  {
+    "number": 296,
+    "title": "更加認識主More About Jesus",
+    "old_number": "",
+    "file": "scores/hymn_296.musicxml",
+    "originalKey": "G",
+    "fifths": 1,
+    "provisional": false
+  },
+  {
+    "number": 297,
+    "title": "對我述說耶穌故事Tell Me the Story of Jesus",
+    "old_number": "",
+    "file": "scores/hymn_297.musicxml",
+    "originalKey": "D",
+    "fifths": 2,
+    "provisional": false
+  },
+  {
+    "number": 298,
+    "title": "請講悠久的故事Tell Me the Old, Old Story",
+    "old_number": "308",
+    "file": "scores/hymn_298.musicxml",
+    "originalKey": "B♭",
+    "fifths": -2,
+    "provisional": false
+  },
+  {
+    "number": 299,
+    "title": "更愛我主More Love to Thee",
+    "old_number": "352",
+    "file": "scores/hymn_299.musicxml",
+    "originalKey": "G",
+    "fifths": 1,
+    "provisional": false
+  },
+  {
+    "number": 300,
+    "title": "我甚愛祂Jesus Has Promised My Shepherd to Be",
+    "old_number": "298",
+    "file": "scores/hymn_300.musicxml",
+    "originalKey": "C",
+    "fifths": 0,
+    "provisional": false
+  },
+  {
+    "number": 301,
+    "title": "我何等愛耶穌O, How I Love Jesus",
+    "old_number": "",
+    "file": "scores/hymn_301.musicxml",
+    "originalKey": "G",
+    "fifths": 1,
+    "provisional": false
+  },
+  {
+    "number": 302,
+    "title": "我愛說主的故事I Love to Tell the Story",
+    "old_number": "307",
+    "file": "scores/hymn_302.musicxml",
+    "originalKey": "G",
+    "fifths": 1,
+    "provisional": false
+  },
+  {
+    "number": 303,
+    "title": "主是我所愛He's the One I Love",
+    "old_number": "",
+    "file": "scores/hymn_303.musicxml",
+    "originalKey": "C",
+    "fifths": 0,
+    "provisional": false
+  },
+  {
+    "number": 304,
+    "title": "深享平安Wonderful Peace",
+    "old_number": "219",
+    "file": "scores/hymn_304.musicxml",
+    "originalKey": "G",
+    "fifths": 1,
+    "provisional": false
+  },
+  {
+    "number": 305,
+    "title": "靠主安泰Safe in the Arms of Jesus",
+    "old_number": "218",
+    "file": "scores/hymn_305.musicxml",
+    "originalKey": "F",
+    "fifths": -1,
+    "provisional": false
+  },
+  {
+    "number": 306,
+    "title": "主完全的平安Like a River Glorious",
+    "old_number": "",
+    "file": "scores/hymn_306.musicxml",
+    "originalKey": "F",
+    "fifths": -1,
+    "provisional": false
+  },
+  {
+    "number": 307,
+    "title": "幸福的保證Blessed Assurance",
+    "old_number": "220",
+    "file": "scores/hymn_307.musicxml",
+    "originalKey": "C",
+    "fifths": 0,
+    "provisional": false
+  },
+  {
+    "number": 308,
+    "title": "倚靠主臂膀Leaning on the Everlasting Arms",
+    "old_number": "221",
+    "file": "scores/hymn_308.musicxml",
+    "originalKey": "A♭",
+    "fifths": -4,
+    "provisional": false
+  },
+  {
+    "number": 309,
+    "title": "日光照我心Sunshine In My Soul",
+    "old_number": "222",
+    "file": "scores/hymn_309.musicxml",
+    "originalKey": "G",
+    "fifths": 1,
+    "provisional": false
+  },
+  {
+    "number": 310,
+    "title": "我父是王A Child of the King",
+    "old_number": "223",
+    "file": "scores/hymn_310.musicxml",
+    "originalKey": "E♭",
+    "fifths": -3,
+    "provisional": false
+  },
+  {
+    "number": 311,
+    "title": "自耶穌來住在我心Since Jesus Came into My Heart",
+    "old_number": "224",
+    "file": "scores/hymn_311.musicxml",
+    "originalKey": "A♭",
+    "fifths": -4,
+    "provisional": false
+  },
+  {
+    "number": 312,
+    "title": "平安如河水When Peace, Like a River",
+    "old_number": "225",
+    "file": "scores/hymn_312.musicxml",
+    "originalKey": "C",
+    "fifths": 0,
+    "provisional": false
+  },
+  {
+    "number": 313,
+    "title": "華冠代替塵灰Beauty for Ashes",
+    "old_number": "226",
+    "file": "scores/hymn_313.musicxml",
+    "originalKey": "G",
+    "fifths": 1,
+    "provisional": false
+  },
+  {
+    "number": 314,
+    "title": "我靈鎮靜Be Still, My Soul",
+    "old_number": "",
+    "file": "scores/hymn_314.musicxml",
+    "originalKey": "F",
+    "fifths": -1,
+    "provisional": false
+  },
+  {
+    "number": 315,
+    "title": "祂屬於我I Know He's Mine",
+    "old_number": "",
+    "file": "scores/hymn_315.musicxml",
+    "originalKey": "A",
+    "fifths": 3,
+    "provisional": false
+  },
+  {
+    "number": 316,
+    "title": "世上之光Jesus, the Light of the World",
+    "old_number": "305",
+    "file": "scores/hymn_316.musicxml",
+    "originalKey": "F",
+    "fifths": -1,
+    "provisional": false
+  },
+  {
+    "number": 317,
+    "title": "至寶聖名Precious Name",
+    "old_number": "306",
+    "file": "scores/hymn_317.musicxml",
+    "originalKey": "A♭",
+    "fifths": -4,
+    "provisional": false
+  },
+  {
+    "number": 318,
+    "title": "忍耐等候Wait, and Murmur Not",
+    "old_number": "356",
+    "file": "scores/hymn_318.musicxml",
+    "originalKey": "C",
+    "fifths": 0,
+    "provisional": false
+  },
+  {
+    "number": 319,
+    "title": "主永不離你I Will Never Leave Thee",
+    "old_number": "384",
+    "file": "scores/hymn_319.musicxml",
+    "originalKey": "D",
+    "fifths": 2,
+    "provisional": false
+  },
+  {
+    "number": 320,
+    "title": "與主相見Some Day the Silver Cord Will Break",
+    "old_number": "355",
+    "file": "scores/hymn_320.musicxml",
+    "originalKey": "E♭",
+    "fifths": -3,
+    "provisional": false
+  },
+  {
+    "number": 321,
+    "title": "更與我主親近Nearer, My God, to Thee",
+    "old_number": "351",
+    "file": "scores/hymn_321.musicxml",
+    "originalKey": "F",
+    "fifths": -1,
+    "provisional": false
+  },
+  {
+    "number": 322,
+    "title": "過不多時Just a Few More Days",
+    "old_number": "361",
+    "file": "scores/hymn_322.musicxml",
+    "originalKey": "G",
+    "fifths": 1,
+    "provisional": false
+  },
+  {
+    "number": 323,
+    "title": "重擔皆卸下Burdens Are Lifted at Calvary",
+    "old_number": "",
+    "file": "scores/hymn_323.musicxml",
+    "originalKey": "F",
+    "fifths": -1,
+    "provisional": false
+  },
+  {
+    "number": 324,
+    "title": "仰望救主Precious Redeemer",
+    "old_number": "357",
+    "file": "scores/hymn_324.musicxml",
+    "originalKey": "E♭",
+    "fifths": -3,
+    "provisional": false
+  },
+  {
+    "number": 325,
+    "title": "日落之那邊Beyond the Sunset",
+    "old_number": "360",
+    "file": "scores/hymn_325.musicxml",
+    "originalKey": "D",
+    "fifths": 2,
+    "provisional": false
+  },
+  {
+    "number": 326,
+    "title": "天鄉之歌A Song of Heaven and Homeland",
+    "old_number": "491",
+    "file": "scores/hymn_326.musicxml",
+    "originalKey": "F",
+    "fifths": -1,
+    "provisional": false
+  },
+  {
+    "number": 327,
+    "title": "微聲盼望Whispering Hope",
+    "old_number": "",
+    "file": "scores/hymn_327.musicxml",
+    "originalKey": "C",
+    "fifths": 0,
+    "provisional": false
+  },
+  {
+    "number": 328,
+    "title": "我知誰掌管明天I Know Who Holds Tomorrow",
+    "old_number": "",
+    "file": "scores/hymn_328.musicxml",
+    "originalKey": "B♭",
+    "fifths": -2,
+    "provisional": false
+  },
+  {
+    "number": 329,
+    "title": "耶穌心意中In the Heart of Jesus",
+    "old_number": "324",
+    "file": "scores/hymn_329.musicxml",
+    "originalKey": "F",
+    "fifths": -1,
+    "provisional": false
+  },
+  {
+    "number": 330,
+    "title": "求主滿我杯Fill My Cup, Lord",
+    "old_number": "",
+    "file": "scores/hymn_330.musicxml",
+    "originalKey": "B♭",
+    "fifths": -2,
+    "provisional": false
+  },
+  {
+    "number": 331,
+    "title": "我有一救主I Have a Saviour",
+    "old_number": "166",
+    "file": "scores/hymn_331.musicxml",
+    "originalKey": "F",
+    "fifths": -1,
+    "provisional": false
+  },
+  {
+    "number": 332,
+    "title": "求莫棄我Pass Me Not, O Gentle Saviour",
+    "old_number": "187",
+    "file": "scores/hymn_332.musicxml",
+    "originalKey": "G",
+    "fifths": 1,
+    "provisional": false
+  },
+  {
+    "number": 333,
+    "title": "用功成聖Take Time to Be Holy",
+    "old_number": "229",
+    "file": "scores/hymn_333.musicxml",
+    "originalKey": "F",
+    "fifths": -1,
+    "provisional": false
+  },
+  {
+    "number": 334,
+    "title": "我需至寶主耶穌I Need Thee, Precious Jesus",
+    "old_number": "230",
+    "file": "scores/hymn_334.musicxml",
+    "originalKey": "F",
+    "fifths": -1,
+    "provisional": false
+  },
+  {
+    "number": 335,
+    "title": "園中獨步In the Garden",
+    "old_number": "231",
+    "file": "scores/hymn_335.musicxml",
+    "originalKey": "A♭",
+    "fifths": -4,
+    "provisional": false
+  },
+  {
+    "number": 336,
+    "title": "受試煉的時候In the Hour of Trial",
+    "old_number": "233",
+    "file": "scores/hymn_336.musicxml",
+    "originalKey": "B♭",
+    "fifths": -2,
+    "provisional": false
+  },
+  {
+    "number": 337,
+    "title": "禱告良辰Sweet Hour of Prayer",
+    "old_number": "236",
+    "file": "scores/hymn_337.musicxml",
+    "originalKey": "C",
+    "fifths": 0,
+    "provisional": false
+  },
+  {
+    "number": 338,
+    "title": "須靜默Be Silent, Be Silent",
+    "old_number": "238",
+    "file": "scores/hymn_338.musicxml",
+    "originalKey": "B♭",
+    "fifths": -2,
+    "provisional": false
+  },
+  {
+    "number": 339,
+    "title": "求主教導Speak to My Soul",
+    "old_number": "245",
+    "file": "scores/hymn_339.musicxml",
+    "originalKey": "D",
+    "fifths": 2,
+    "provisional": false
+  },
+  {
+    "number": 340,
+    "title": "恩友耶穌What a Friend We Have in Jesus",
+    "old_number": "241",
+    "file": "scores/hymn_340.musicxml",
+    "originalKey": "F",
+    "fifths": -1,
+    "provisional": false
+  },
+  {
+    "number": 341,
+    "title": "進入我心Into My Heart",
+    "old_number": "",
+    "file": "scores/hymn_341.musicxml",
+    "originalKey": "F",
+    "fifths": -1,
+    "provisional": false
+  },
+  {
+    "number": 342,
+    "title": "耶穌曾應許Jesus, Thou Hast Promised",
+    "old_number": "242",
+    "file": "scores/hymn_342.musicxml",
+    "originalKey": "G",
+    "fifths": 1,
+    "provisional": false
+  },
+  {
+    "number": 343,
+    "title": "在各各他At Calvary",
+    "old_number": "",
+    "file": "scores/hymn_343.musicxml",
+    "originalKey": "C",
+    "fifths": 0,
+    "provisional": false
+  },
+  {
+    "number": 344,
+    "title": "得福良辰‘Tis the Blessed Hour of Prayer",
+    "old_number": "243",
+    "file": "scores/hymn_344.musicxml",
+    "originalKey": "D♭",
+    "fifths": -5,
+    "provisional": false
+  },
+  {
+    "number": 345,
+    "title": "先求真光At First I Prayed for Light",
+    "old_number": "239",
+    "file": "scores/hymn_345.musicxml",
+    "originalKey": "G",
+    "fifths": 1,
+    "provisional": false
+  },
+  {
+    "number": 346,
+    "title": "我願像耶穌Like Jesus",
+    "old_number": "379",
+    "file": "scores/hymn_346.musicxml",
+    "originalKey": "D",
+    "fifths": 2,
+    "provisional": false
+  },
+  {
+    "number": 347,
+    "title": "晚禱An Evening Prayer",
+    "old_number": "272",
+    "file": "scores/hymn_347.musicxml",
+    "originalKey": "G",
+    "fifths": 1,
+    "provisional": false
+  },
+  {
+    "number": 348,
+    "title": "親愛之主Dear Lord and Father",
+    "old_number": "274",
+    "file": "scores/hymn_348.musicxml",
+    "originalKey": "C",
+    "fifths": 0,
+    "provisional": false
+  },
+  {
+    "number": 349,
+    "title": "時刻需要主I Need Thee Every Hour",
+    "old_number": "276",
+    "file": "scores/hymn_349.musicxml",
+    "originalKey": "A♭",
+    "fifths": -4,
+    "provisional": false
+  },
+  {
+    "number": 350,
+    "title": "我的燈需要油Oil in My Lamp",
+    "old_number": "",
+    "file": "scores/hymn_350.musicxml",
+    "originalKey": "D",
+    "fifths": 2,
+    "provisional": false
+  },
+  {
+    "number": 351,
+    "title": "真誠代求I Need the Prayers",
+    "old_number": "",
+    "file": "scores/hymn_351.musicxml",
+    "originalKey": "C",
+    "fifths": 0,
+    "provisional": false
+  },
+  {
+    "number": 352,
+    "title": "有人在為你禱告Someone Is Praying for You",
+    "old_number": "",
+    "file": "scores/hymn_352.musicxml",
+    "originalKey": "G",
+    "fifths": 1,
+    "provisional": false
+  },
+  {
+    "number": 353,
+    "title": "清潔之心A Clean Heart",
+    "old_number": "353",
+    "file": "scores/hymn_353.musicxml",
+    "originalKey": "A",
+    "fifths": 3,
+    "provisional": false
+  },
+  {
+    "number": 354,
+    "title": "我願見耶穌We Would See Jesus",
+    "old_number": "362",
+    "file": "scores/hymn_354.musicxml",
+    "originalKey": "E♭",
+    "fifths": -3,
+    "provisional": false
+  },
+  {
+    "number": 355,
+    "title": "愛我靈的主Jesus, Lover of My Soul",
+    "old_number": "364",
+    "file": "scores/hymn_355.musicxml",
+    "originalKey": "E♭",
+    "fifths": -3,
+    "provisional": false
+  },
+  {
+    "number": 356,
+    "title": "時刻與主親Saviour, More Than Life to Me",
+    "old_number": "377",
+    "file": "scores/hymn_356.musicxml",
+    "originalKey": "G",
+    "fifths": 1,
+    "provisional": false
+  },
+  {
+    "number": 357,
+    "title": "你在那裏嗎?Were You There?",
+    "old_number": "480",
+    "file": "scores/hymn_357.musicxml",
+    "originalKey": "E♭",
+    "fifths": -3,
+    "provisional": true,
+    "master": "masters/hymn_357.mscz"
+  },
+  {
+    "number": 358,
+    "title": "十架下的禱告Prayer at the Cross",
+    "old_number": "",
+    "file": "scores/hymn_358.musicxml",
+    "originalKey": "D♭",
+    "fifths": -5,
+    "provisional": false
+  },
+  {
+    "number": 359,
+    "title": "要禱告交託耶穌Take It to Jesus in Prayer",
+    "old_number": "",
+    "file": "scores/hymn_359.musicxml",
+    "originalKey": "F",
+    "fifths": -1,
+    "provisional": false
+  },
+  {
+    "number": 360,
+    "title": "想念耶穌Jesus, the Very Thought of Thee",
+    "old_number": "96",
+    "file": "scores/hymn_360.musicxml",
+    "originalKey": "G",
+    "fifths": 1,
+    "provisional": false
+  },
+  {
+    "number": 361,
+    "title": "我靈之光Sun of My Soul",
+    "old_number": "234",
+    "file": "scores/hymn_361.musicxml",
+    "originalKey": "F",
+    "fifths": -1,
+    "provisional": false
+  },
+  {
+    "number": 362,
+    "title": "賜給我祢的心Give Me a Heart Like Thine",
+    "old_number": "",
+    "file": "scores/hymn_362.musicxml",
+    "originalKey": "E♭",
+    "fifths": -3,
+    "provisional": false
+  },
+  {
+    "number": 363,
+    "title": "主的道路God’s Way Is the Best Way",
+    "old_number": "278",
+    "file": "scores/hymn_363.musicxml",
+    "originalKey": "D",
+    "fifths": 2,
+    "provisional": false
+  },
+  {
+    "number": 364,
+    "title": "穩固根基How Firm a Foundation",
+    "old_number": "285",
+    "file": "scores/hymn_364.musicxml",
+    "originalKey": "G",
+    "fifths": 1,
+    "provisional": false
+  },
+  {
+    "number": 365,
+    "title": "天父知道My Father Knows",
+    "old_number": "279",
+    "file": "scores/hymn_365.musicxml",
+    "originalKey": "C",
+    "fifths": 0,
+    "provisional": false
+  },
+  {
+    "number": 366,
+    "title": "行在光中Walk in the Light",
+    "old_number": "300",
+    "file": "scores/hymn_366.musicxml",
+    "originalKey": "F",
+    "fifths": -1,
+    "provisional": false
+  },
+  {
+    "number": 367,
+    "title": "主必保守I Know Whom I Have Believed",
+    "old_number": "281",
+    "file": "scores/hymn_367.musicxml",
+    "originalKey": "D",
+    "fifths": 2,
+    "provisional": false
+  },
+  {
+    "number": 368,
+    "title": "倚靠耶穌Trusting Jesus",
+    "old_number": "282",
+    "file": "scores/hymn_368.musicxml",
+    "originalKey": "F",
+    "fifths": -1,
+    "provisional": false
+  },
+  {
+    "number": 369,
+    "title": "我主是我光The Lord Is My Light",
+    "old_number": "283",
+    "file": "scores/hymn_369.musicxml",
+    "originalKey": "G",
+    "fifths": 1,
+    "provisional": false
+  },
+  {
+    "number": 370,
+    "title": "我心仰望我主My Faith Looks Up to Thee",
+    "old_number": "275",
+    "file": "scores/hymn_370.musicxml",
+    "originalKey": "D",
+    "fifths": 2,
+    "provisional": false
+  },
+  {
+    "number": 371,
+    "title": "堅固保障A Mighty Fortress",
+    "old_number": "286",
+    "file": "scores/hymn_371.musicxml",
+    "originalKey": "C",
+    "fifths": 0,
+    "provisional": false
+  },
+  {
+    "number": 372,
+    "title": "別無根基My Hope Is Built on Nothing Less",
+    "old_number": "288",
+    "file": "scores/hymn_372.musicxml",
+    "originalKey": "F",
+    "fifths": -1,
+    "provisional": false
+  },
+  {
+    "number": 373,
+    "title": "信而從主Trust and Obey",
+    "old_number": "289",
+    "file": "scores/hymn_373.musicxml",
+    "originalKey": "F",
+    "fifths": -1,
+    "provisional": false
+  },
+  {
+    "number": 374,
+    "title": "時刻蒙恩Moment by Moment",
+    "old_number": "290",
+    "file": "scores/hymn_374.musicxml",
+    "originalKey": "F",
+    "fifths": -1,
+    "provisional": false
+  },
+  {
+    "number": 375,
+    "title": "拋碇於靈磐Will Your Anchor Hold?",
+    "old_number": "291",
+    "file": "scores/hymn_375.musicxml",
+    "originalKey": "F",
+    "fifths": -1,
+    "provisional": false
+  },
+  {
+    "number": 376,
+    "title": "藏身於主O Safe to the Rock",
+    "old_number": "292",
+    "file": "scores/hymn_376.musicxml",
+    "originalKey": "D",
+    "fifths": 2,
+    "provisional": false
+  },
+  {
+    "number": 377,
+    "title": "在主翼下Under His Wings",
+    "old_number": "293",
+    "file": "scores/hymn_377.musicxml",
+    "originalKey": "C",
+    "fifths": 0,
+    "provisional": false
+  },
+  {
+    "number": 378,
+    "title": "信靠耶穌‘Tis So Sweet to Trust in Jesus",
+    "old_number": "294",
+    "file": "scores/hymn_378.musicxml",
+    "originalKey": "G",
+    "fifths": 1,
+    "provisional": false
+  },
+  {
+    "number": 379,
+    "title": "隨處與主同在Anywhere With Jesus",
+    "old_number": "295",
+    "file": "scores/hymn_379.musicxml",
+    "originalKey": "D",
+    "fifths": 2,
+    "provisional": false
+  },
+  {
+    "number": 380,
+    "title": "我正需要主Just When I Need Him",
+    "old_number": "296",
+    "file": "scores/hymn_380.musicxml",
+    "originalKey": "D♭",
+    "fifths": -5,
+    "provisional": false
+  },
+  {
+    "number": 381,
+    "title": "名錄生命冊？Is My Name Written There?",
+    "old_number": "301",
+    "file": "scores/hymn_381.musicxml",
+    "originalKey": "G",
+    "fifths": 1,
+    "provisional": false
+  },
+  {
+    "number": 382,
+    "title": "坐在主腳前Sitting at the Feet of Jesus",
+    "old_number": "302",
+    "file": "scores/hymn_382.musicxml",
+    "originalKey": "F",
+    "fifths": -1,
+    "provisional": false
+  },
+  {
+    "number": 383,
+    "title": "拒絕試探Yield Not to Temptation",
+    "old_number": "461",
+    "file": "scores/hymn_383.musicxml",
+    "originalKey": "A♭",
+    "fifths": -4,
+    "provisional": false
+  },
+  {
+    "number": 384,
+    "title": "因祂活著Because He Lives",
+    "old_number": "",
+    "file": "scores/hymn_384.musicxml",
+    "originalKey": "A♭",
+    "fifths": -4,
+    "provisional": false
+  },
+  {
+    "number": 385,
+    "title": "堅立在應許上Standing on the Promises",
+    "old_number": "",
+    "file": "scores/hymn_385.musicxml",
+    "originalKey": "A♭",
+    "fifths": -4,
+    "provisional": false
+  },
+  {
+    "number": 386,
+    "title": "每一天Day by Day",
+    "old_number": "",
+    "file": "scores/hymn_386.musicxml",
+    "originalKey": "D",
+    "fifths": 2,
+    "provisional": false
+  },
+  {
+    "number": 387,
+    "title": "主是磐石A Shelter in the Time of Storm",
+    "old_number": "",
+    "file": "scores/hymn_387.musicxml",
+    "originalKey": "F",
+    "fifths": -1,
+    "provisional": false
+  },
+  {
+    "number": 388,
+    "title": "完全奉獻I Surrender All",
+    "old_number": "182",
+    "file": "scores/hymn_388.musicxml",
+    "originalKey": "D",
+    "fifths": 2,
+    "provisional": false
+  },
+  {
+    "number": 389,
+    "title": "主照祢旨意Have Thine Own Way, Lord",
+    "old_number": "248",
+    "file": "scores/hymn_389.musicxml",
+    "originalKey": "E♭",
+    "fifths": -3,
+    "provisional": false
+  },
+  {
+    "number": 390,
+    "title": "負起十架Jesus, I My Cross Have Taken",
+    "old_number": "250",
+    "file": "scores/hymn_390.musicxml",
+    "originalKey": "A",
+    "fifths": 3,
+    "provisional": false
+  },
+  {
+    "number": 391,
+    "title": "更近我主Draw Me Nearer",
+    "old_number": "261",
+    "file": "scores/hymn_391.musicxml",
+    "originalKey": "G",
+    "fifths": 1,
+    "provisional": false
+  },
+  {
+    "number": 392,
+    "title": "奉獻身心Take My Life and Let It Be",
+    "old_number": "252",
+    "file": "scores/hymn_392.musicxml",
+    "originalKey": "F",
+    "fifths": -1,
+    "provisional": false
+  },
+  {
+    "number": 393,
+    "title": "我愛主耶穌My Jesus, I Love Thee",
+    "old_number": "253",
+    "file": "scores/hymn_393.musicxml",
+    "originalKey": "F",
+    "fifths": -1,
+    "provisional": false
+  },
+  {
+    "number": 394,
+    "title": "求主居我心Live Out Thy Life Within Me",
+    "old_number": "254",
+    "file": "scores/hymn_394.musicxml",
+    "originalKey": "D",
+    "fifths": 2,
+    "provisional": false
+  },
+  {
+    "number": 395,
+    "title": "在主十架下Beneath the Cross of Jesus",
+    "old_number": "255",
+    "file": "scores/hymn_395.musicxml",
+    "originalKey": "D♭",
+    "fifths": -5,
+    "provisional": false
+  },
+  {
+    "number": 396,
+    "title": "願作主囚Make Me a Captive, Lord",
+    "old_number": "256",
+    "file": "scores/hymn_396.musicxml",
+    "originalKey": "D",
+    "fifths": 2,
+    "provisional": false
+  },
+  {
+    "number": 397,
+    "title": "我已許願O Jesus, I Have Promised",
+    "old_number": "257",
+    "file": "scores/hymn_397.musicxml",
+    "originalKey": "F",
+    "fifths": -1,
+    "provisional": false
+  },
+  {
+    "number": 398,
+    "title": "比雪還白Whiter Than Snow",
+    "old_number": "259",
+    "file": "scores/hymn_398.musicxml",
+    "originalKey": "G",
+    "fifths": 1,
+    "provisional": false
+  },
+  {
+    "number": 399,
+    "title": "披主義袍Cover With His Life",
+    "old_number": "260",
+    "file": "scores/hymn_399.musicxml",
+    "originalKey": "D♭",
+    "fifths": -5,
+    "provisional": false
+  },
+  {
+    "number": 400,
+    "title": "頌主之心O for a Heart to Praise My God",
+    "old_number": "17",
+    "file": "scores/hymn_400.musicxml",
+    "originalKey": "G",
+    "fifths": 1,
+    "provisional": false
+  },
+  {
+    "number": 401,
+    "title": "非我乃主Not I, but Christ",
+    "old_number": "251",
+    "file": "scores/hymn_401.musicxml",
+    "originalKey": "D",
+    "fifths": 2,
+    "provisional": false
+  },
+  {
+    "number": 402,
+    "title": "親近十架Near the Cross",
+    "old_number": "262",
+    "file": "scores/hymn_402.musicxml",
+    "originalKey": "F",
+    "fifths": -1,
+    "provisional": false
+  },
+  {
+    "number": 403,
+    "title": "放棄世界Take the World, but Give Me Jesus",
+    "old_number": "263",
+    "file": "scores/hymn_403.musicxml",
+    "originalKey": "F",
+    "fifths": -1,
+    "provisional": false
+  },
+  {
+    "number": 404,
+    "title": "我今全屬祢Wholly Thine",
+    "old_number": "264",
+    "file": "scores/hymn_404.musicxml",
+    "originalKey": "G",
+    "fifths": 1,
+    "provisional": false
+  },
+  {
+    "number": 405,
+    "title": "來就聖父Father, We Come to Thee",
+    "old_number": "266",
+    "file": "scores/hymn_405.musicxml",
+    "originalKey": "E♭",
+    "fifths": -3,
+    "provisional": false
+  },
+  {
+    "number": 406,
+    "title": "領我到髑髏地Lead Me to Calvary",
+    "old_number": "268",
+    "file": "scores/hymn_406.musicxml",
+    "originalKey": "D",
+    "fifths": 2,
+    "provisional": false
+  },
+  {
+    "number": 407,
+    "title": "開我眼睛Open My Eyes, That I May See",
+    "old_number": "269",
+    "file": "scores/hymn_407.musicxml",
+    "originalKey": "A♭",
+    "fifths": -4,
+    "provisional": false
+  },
+  {
+    "number": 408,
+    "title": "遵行主旨To Do Thy Will",
+    "old_number": "270",
+    "file": "scores/hymn_408.musicxml",
+    "originalKey": "E♭",
+    "fifths": -3,
+    "provisional": false
+  },
+  {
+    "number": 409,
+    "title": "為主而生活Living for Jesus",
+    "old_number": "271",
+    "file": "scores/hymn_409.musicxml",
+    "originalKey": "F",
+    "fifths": -1,
+    "provisional": false
+  },
+  {
+    "number": 410,
+    "title": "效法但以理Dare to Be a Daniel",
+    "old_number": "460",
+    "file": "scores/hymn_410.musicxml",
+    "originalKey": "A♭",
+    "fifths": -4,
+    "provisional": false
+  },
+  {
+    "number": 411,
+    "title": "我須忠實I Would Be True",
+    "old_number": "409",
+    "file": "scores/hymn_411.musicxml",
+    "originalKey": "E♭",
+    "fifths": -3,
+    "provisional": false
+  },
+  {
+    "number": 412,
+    "title": "青年獻身We Have Heard Thy Call, Lord Jesus",
+    "old_number": "407",
+    "file": "scores/hymn_412.musicxml",
+    "originalKey": "A♭",
+    "fifths": -4,
+    "provisional": false
+  },
+  {
+    "number": 413,
+    "title": "背負十架Must Jesus Bear the Cross Alone?",
+    "old_number": "273",
+    "file": "scores/hymn_413.musicxml",
+    "originalKey": "G",
+    "fifths": 1,
+    "provisional": false
+  },
+  {
+    "number": 414,
+    "title": "先賢之信Faith of Our Fathers",
+    "old_number": "414",
+    "file": "scores/hymn_414.musicxml",
+    "originalKey": "G",
+    "fifths": 1,
+    "provisional": false
+  },
+  {
+    "number": 415,
+    "title": "義勇為主耶穌Volunteers for Jesus",
+    "old_number": "411",
+    "file": "scores/hymn_415.musicxml",
+    "originalKey": "F",
+    "fifths": -1,
+    "provisional": false
+  },
+  {
+    "number": 416,
+    "title": "我寧願有耶穌I'd Rather Have Jesus",
+    "old_number": "",
+    "file": "scores/hymn_416.musicxml",
+    "originalKey": "C",
+    "fifths": 0,
+    "provisional": false
+  },
+  {
+    "number": 417,
+    "title": "緊隨主行O, for a Closer Walk!",
+    "old_number": "358",
+    "file": "scores/hymn_417.musicxml",
+    "originalKey": "F",
+    "fifths": -1,
+    "provisional": false
+  },
+  {
+    "number": 418,
+    "title": "在我心Lord, I Want to Be a Christian",
+    "old_number": "481",
+    "file": "scores/hymn_418.musicxml",
+    "originalKey": "E♭",
+    "fifths": -3,
+    "provisional": false
+  },
+  {
+    "number": 419,
+    "title": "與主更親Nearer, Still Nearer",
+    "old_number": "363",
+    "file": "scores/hymn_419.musicxml",
+    "originalKey": "D♭",
+    "fifths": -5,
+    "provisional": false
+  },
+  {
+    "number": 420,
+    "title": "我願效學耶穌I Would Be Like Jesus",
+    "old_number": "",
+    "file": "scores/hymn_420.musicxml",
+    "originalKey": "G",
+    "fifths": 1,
+    "provisional": false
+  },
+  {
+    "number": 421,
+    "title": "主，祢犧牲的愛Saviour, Thy Dying Love",
+    "old_number": "",
+    "file": "scores/hymn_421.musicxml",
+    "originalKey": "G",
+    "fifths": 1,
+    "provisional": false
+  },
+  {
+    "number": 422,
+    "title": "我願跟從祢I Will Follow Thee",
+    "old_number": "403",
+    "file": "scores/hymn_422.musicxml",
+    "originalKey": "A♭",
+    "fifths": -4,
+    "provisional": false
+  },
+  {
+    "number": 423,
+    "title": "全無阻隔Nothing Between",
+    "old_number": "",
+    "file": "scores/hymn_423.musicxml",
+    "originalKey": "F",
+    "fifths": -1,
+    "provisional": false
+  },
+  {
+    "number": 424,
+    "title": "一路引導All the Way",
+    "old_number": "284",
+    "file": "scores/hymn_424.musicxml",
+    "originalKey": "G",
+    "fifths": 1,
+    "provisional": false
+  },
+  {
+    "number": 425,
+    "title": "主，牽我手Hold Thou My Hand",
+    "old_number": "",
+    "file": "scores/hymn_425.musicxml",
+    "originalKey": "A♭",
+    "fifths": -4,
+    "provisional": false
+  },
+  {
+    "number": 426,
+    "title": "求主導我前行Saviour, Like a Shepherd",
+    "old_number": "367",
+    "file": "scores/hymn_426.musicxml",
+    "originalKey": "D",
+    "fifths": 2,
+    "provisional": false
+  },
+  {
+    "number": 427,
+    "title": "求主導我Saviour, Lead Me",
+    "old_number": "366",
+    "file": "scores/hymn_427.musicxml",
+    "originalKey": "C",
+    "fifths": 0,
+    "provisional": false
+  },
+  {
+    "number": 428,
+    "title": "耶穌領我He Leadeth Me",
+    "old_number": "382",
+    "file": "scores/hymn_428.musicxml",
+    "originalKey": "C",
+    "fifths": 0,
+    "provisional": false
+  },
+  {
+    "number": 429,
+    "title": "求主導引Guide Me, O Thou Great Jehovah",
+    "old_number": "368",
+    "file": "scores/hymn_429.musicxml",
+    "originalKey": "G",
+    "fifths": 1,
+    "provisional": false
+  },
+  {
+    "number": 430,
+    "title": "施恩引導Lead Kindly Light",
+    "old_number": "374",
+    "file": "scores/hymn_430.musicxml",
+    "originalKey": "A♭",
+    "fifths": -4,
+    "provisional": false
+  },
+  {
+    "number": 431,
+    "title": "願主旨意得成My Jesus, as Thou Wilt",
+    "old_number": "372",
+    "file": "scores/hymn_431.musicxml",
+    "originalKey": "D",
+    "fifths": 2,
+    "provisional": false
+  },
+  {
+    "number": 432,
+    "title": "上主是我牧者The Lord Is My Shepherd",
+    "old_number": "381",
+    "file": "scores/hymn_432.musicxml",
+    "originalKey": "F",
+    "fifths": -1,
+    "provisional": false
+  },
+  {
+    "number": 433,
+    "title": "我需主同在I Must Have the Saviour With Me",
+    "old_number": "378",
+    "file": "scores/hymn_433.musicxml",
+    "originalKey": "D",
+    "fifths": 2,
+    "provisional": false
+  },
+  {
+    "number": 434,
+    "title": "主耶和華是我牧者The Lord's My Shepherd",
+    "old_number": "",
+    "file": "scores/hymn_434.musicxml",
+    "originalKey": "F",
+    "fifths": -1,
+    "provisional": false
+  },
+  {
+    "number": 435,
+    "title": "但願與主親密同行Oh, for a Closer Walk",
+    "old_number": "",
+    "file": "scores/hymn_435.musicxml",
+    "originalKey": "G",
+    "fifths": 1,
+    "provisional": false
+  },
+  {
+    "number": 436,
+    "title": "主阿，指示祢路Teach Me Thy Way, O Lord",
+    "old_number": "",
+    "file": "scores/hymn_436.musicxml",
+    "originalKey": "E♭",
+    "fifths": -3,
+    "provisional": false
+  },
+  {
+    "number": 437,
+    "title": "求主領導我Jesus, Saviour, Pilot Me",
+    "old_number": "369",
+    "file": "scores/hymn_437.musicxml",
+    "originalKey": "A♭",
+    "fifths": -4,
+    "provisional": false
+  },
+  {
+    "number": 438,
+    "title": "我是主的羊His Sheep Am I",
+    "old_number": "",
+    "file": "scores/hymn_438.musicxml",
+    "originalKey": "D",
+    "fifths": 2,
+    "provisional": false
+  },
+  {
+    "number": 439,
+    "title": "與主同行O Let Me Walk With Thee",
+    "old_number": "365",
+    "file": "scores/hymn_439.musicxml",
+    "originalKey": "G",
+    "fifths": 1,
+    "provisional": false
+  },
+  {
+    "number": 440,
+    "title": "成為我異象Be Thou My Vision",
+    "old_number": "",
+    "file": "scores/hymn_440.musicxml",
+    "originalKey": "E♭",
+    "fifths": -3,
+    "provisional": false
+  },
+  {
+    "number": 441,
+    "title": "與主同行真榮耀快樂It Is Glory Just to Walk with Him",
+    "old_number": "",
+    "file": "scores/hymn_441.musicxml",
+    "originalKey": "B♭",
+    "fifths": -2,
+    "provisional": false
+  },
+  {
+    "number": 442,
+    "title": "親愛主，牽我手Precious Lord, Take My Hand",
+    "old_number": "",
+    "file": "scores/hymn_442.musicxml",
+    "originalKey": "G",
+    "fifths": 1,
+    "provisional": false
+  },
+  {
+    "number": 443,
+    "title": "感恩信徒一齊來Come, Ye Thankful People",
+    "old_number": "207",
+    "file": "scores/hymn_443.musicxml",
+    "originalKey": "F",
+    "fifths": -1,
+    "provisional": false
+  },
+  {
+    "number": 444,
+    "title": "齊來謝主Now Thank We All Our God.",
+    "old_number": "57",
+    "file": "scores/hymn_444.musicxml",
+    "originalKey": "E♭",
+    "fifths": -3,
+    "provisional": false
+  },
+  {
+    "number": 445,
+    "title": "奇妙的救主A Wonderful Saviour Is Jesus My Lord",
+    "old_number": "209",
+    "file": "scores/hymn_445.musicxml",
+    "originalKey": "C",
+    "fifths": 0,
+    "provisional": false
+  },
+  {
+    "number": 446,
+    "title": "環顧大地好風光For the Beauty of the Earth",
+    "old_number": "20",
+    "file": "scores/hymn_446.musicxml",
+    "originalKey": "G",
+    "fifths": 1,
+    "provisional": false
+  },
+  {
+    "number": 447,
+    "title": "數算恩典Count Your Blessings",
+    "old_number": "299",
+    "file": "scores/hymn_447.musicxml",
+    "originalKey": "D",
+    "fifths": 2,
+    "provisional": false
+  },
+  {
+    "number": 448,
+    "title": "感恩歌頌Let All Things Now Living",
+    "old_number": "",
+    "file": "scores/hymn_448.musicxml",
+    "originalKey": "F",
+    "fifths": -1,
+    "provisional": false
+  },
+  {
+    "number": 449,
+    "title": "感謝神Thanks to God",
+    "old_number": "",
+    "file": "scores/hymn_449.musicxml",
+    "originalKey": "B♭",
+    "fifths": -2,
+    "provisional": false
+  },
+  {
+    "number": 450,
+    "title": "聖潔喜樂In Joyful High and Holy Lays",
+    "old_number": "210",
+    "file": "scores/hymn_450.musicxml",
+    "originalKey": "B♭",
+    "fifths": -2,
+    "provisional": false
+  },
+  {
+    "number": 451,
+    "title": "默想美地I Am Thinking Today of That Beautiful Land",
+    "old_number": "316",
+    "file": "scores/hymn_451.musicxml",
+    "originalKey": "A",
+    "fifths": 3,
+    "provisional": false
+  },
+  {
+    "number": 452,
+    "title": "將你最好的獻與主Give of Your Best to the Master",
+    "old_number": "",
+    "file": "scores/hymn_452.musicxml",
+    "originalKey": "E♭",
+    "fifths": -3,
+    "provisional": false
+  },
+  {
+    "number": 453,
+    "title": "與主同工Working, O Christ, With Thee",
+    "old_number": "321",
+    "file": "scores/hymn_453.musicxml",
+    "originalKey": "F",
+    "fifths": -1,
+    "provisional": false
+  },
+  {
+    "number": 454,
+    "title": "聽主呼召Hark, I Hear My Name",
+    "old_number": "319",
+    "file": "scores/hymn_454.musicxml",
+    "originalKey": "G",
+    "fifths": 1,
+    "provisional": false
+  },
+  {
+    "number": 455,
+    "title": "為耶穌勞力Toiling for Jesus",
+    "old_number": "330",
+    "file": "scores/hymn_455.musicxml",
+    "originalKey": "A",
+    "fifths": 3,
+    "provisional": false
+  },
+  {
+    "number": 456,
+    "title": "無論何處，放光明Brighten the Corner照耀一隅",
+    "old_number": "329",
+    "file": "scores/hymn_456.musicxml",
+    "originalKey": "C",
+    "fifths": 0,
+    "provisional": false
+  },
+  {
+    "number": 457,
+    "title": "因愛作工Do Thy Work Manfully",
+    "old_number": "325",
+    "file": "scores/hymn_457.musicxml",
+    "originalKey": "F",
+    "fifths": -1,
+    "provisional": false
+  },
+  {
+    "number": 458,
+    "title": "克己服務Do Something for Somebody",
+    "old_number": "326",
+    "file": "scores/hymn_458.musicxml",
+    "originalKey": "D",
+    "fifths": 2,
+    "provisional": false
+  },
+  {
+    "number": 459,
+    "title": "與主偕行O Master, Let Me Walk With Thee",
+    "old_number": "327",
+    "file": "scores/hymn_459.musicxml",
+    "originalKey": "D♭",
+    "fifths": -5,
+    "provisional": false
+  },
+  {
+    "number": 460,
+    "title": "事奉耶穌The Service of Jesus",
+    "old_number": "328",
+    "file": "scores/hymn_460.musicxml",
+    "originalKey": "D",
+    "fifths": 2,
+    "provisional": false
+  },
+  {
+    "number": 461,
+    "title": "堅守指望Hold Fast Till I Come",
+    "old_number": "122",
+    "file": "scores/hymn_461.musicxml",
+    "originalKey": "F",
+    "fifths": -1,
+    "provisional": false
+  },
+  {
+    "number": 462,
+    "title": "天國之後嗣Heir of the Kingdom",
+    "old_number": "112",
+    "file": "scores/hymn_462.musicxml",
+    "originalKey": "B♭",
+    "fifths": -2,
+    "provisional": false
+  },
+  {
+    "number": 463,
+    "title": "聖徒儆醒Watch, Ye Saints",
+    "old_number": "",
+    "file": "scores/hymn_463.musicxml",
+    "originalKey": "B♭",
+    "fifths": -2,
+    "provisional": false
+  },
+  {
+    "number": 464,
+    "title": "儆醒預備We Know Not the Hour",
+    "old_number": "114",
+    "file": "scores/hymn_464.musicxml",
+    "originalKey": "B♭",
+    "fifths": -2,
+    "provisional": false
+  },
+  {
+    "number": 465,
+    "title": "打美好仗Fight the Good Fight",
+    "old_number": "",
+    "file": "scores/hymn_465.musicxml",
+    "originalKey": "G",
+    "fifths": 1,
+    "provisional": false
+  },
+  {
+    "number": 466,
+    "title": "錫安守望者Watchmen, on the Walls of Zion",
+    "old_number": "123",
+    "file": "scores/hymn_466.musicxml",
+    "originalKey": "C",
+    "fifths": 0,
+    "provisional": false
+  },
+  {
+    "number": 467,
+    "title": "主耶穌再來Lo, Jesus Comes!",
+    "old_number": "",
+    "file": "scores/hymn_467.musicxml",
+    "originalKey": "C",
+    "fifths": 0,
+    "provisional": false
+  },
+  {
+    "number": 468,
+    "title": "儆醒候主Waiting and Watching",
+    "old_number": "126",
+    "file": "scores/hymn_468.musicxml",
+    "originalKey": "E♭",
+    "fifths": -3,
+    "provisional": false
+  },
+  {
+    "number": 469,
+    "title": "務要忠心O Brother, Be Faithful",
+    "old_number": "127",
+    "file": "scores/hymn_469.musicxml",
+    "originalKey": "G",
+    "fifths": 1,
+    "provisional": false
+  },
+  {
+    "number": 470,
+    "title": "站立為耶穌Stand Up! Stand Up for Jesus!",
+    "old_number": "332",
+    "file": "scores/hymn_470.musicxml",
+    "originalKey": "A♭",
+    "fifths": -4,
+    "provisional": false
+  },
+  {
+    "number": 471,
+    "title": "我是耶穌精兵Ho, My Comrades! See the Signal",
+    "old_number": "331",
+    "file": "scores/hymn_471.musicxml",
+    "originalKey": "C",
+    "fifths": 0,
+    "provisional": false
+  },
+  {
+    "number": 472,
+    "title": "永恆之君，引導我Lead On, O King Eternal",
+    "old_number": "335",
+    "file": "scores/hymn_472.musicxml",
+    "originalKey": "C",
+    "fifths": 0,
+    "provisional": false
+  },
+  {
+    "number": 473,
+    "title": "基督精兵Onward, Christian Soldiers!",
+    "old_number": "333",
+    "file": "scores/hymn_473.musicxml",
+    "originalKey": "D",
+    "fifths": 2,
+    "provisional": false
+  },
+  {
+    "number": 474,
+    "title": "迎擊惡敵Stand Like the Brave",
+    "old_number": "339",
+    "file": "scores/hymn_474.musicxml",
+    "originalKey": "G",
+    "fifths": 1,
+    "provisional": false
+  },
+  {
+    "number": 475,
+    "title": "我靈覺醒Awake, My Soul!",
+    "old_number": "337",
+    "file": "scores/hymn_475.musicxml",
+    "originalKey": "F",
+    "fifths": -1,
+    "provisional": false
+  },
+  {
+    "number": 476,
+    "title": "因信得勝Encamped Along the Hills of Light",
+    "old_number": "343",
+    "file": "scores/hymn_476.musicxml",
+    "originalKey": "D",
+    "fifths": 2,
+    "provisional": false
+  },
+  {
+    "number": 477,
+    "title": "主民奮興Rise Up, O Church of God",
+    "old_number": "",
+    "file": "scores/hymn_477.musicxml",
+    "originalKey": "A",
+    "fifths": 3,
+    "provisional": false
+  },
+  {
+    "number": 478,
+    "title": "靠恩得勝Victory Through Grace",
+    "old_number": "493",
+    "file": "scores/hymn_478.musicxml",
+    "originalKey": "A♭",
+    "fifths": -4,
+    "provisional": false
+  },
+  {
+    "number": 479,
+    "title": "高揚號角聲Sound the Battle Cry",
+    "old_number": "462",
+    "file": "scores/hymn_479.musicxml",
+    "originalKey": "A♭",
+    "fifths": -4,
+    "provisional": false
+  },
+  {
+    "number": 480,
+    "title": "驚人時代We Are Living, We Are Dwelling",
+    "old_number": "336",
+    "file": "scores/hymn_480.musicxml",
+    "originalKey": "C",
+    "fifths": 0,
+    "provisional": false
+  },
+  {
+    "number": 481,
+    "title": "往聖潔福地We’re Bound for the Land of the Pure",
+    "old_number": "346",
+    "file": "scores/hymn_481.musicxml",
+    "originalKey": "D",
+    "fifths": 2,
+    "provisional": false
+  },
+  {
+    "number": 482,
+    "title": "我要跟從祢I Will Follow Thee",
+    "old_number": "249",
+    "file": "scores/hymn_482.musicxml",
+    "originalKey": "A♭",
+    "fifths": -4,
+    "provisional": false
+  },
+  {
+    "number": 483,
+    "title": "就要回家In a Little While We're Going Home",
+    "old_number": "350",
+    "file": "scores/hymn_483.musicxml",
+    "originalKey": "D",
+    "fifths": 2,
+    "provisional": false
+  },
+  {
+    "number": 484,
+    "title": "雅各天梯Jacob's Ladder",
+    "old_number": "",
+    "file": "scores/hymn_484.musicxml",
+    "originalKey": "D",
+    "fifths": 2,
+    "provisional": false
+  },
+  {
+    "number": 485,
+    "title": "向高處行I’m Pressing on the Upward Way",
+    "old_number": "354",
+    "file": "scores/hymn_485.musicxml",
+    "originalKey": "G",
+    "fifths": 1,
+    "provisional": false
+  },
+  {
+    "number": 486,
+    "title": "將見我君王We Shall See the King Some Day",
+    "old_number": "348",
+    "file": "scores/hymn_486.musicxml",
+    "originalKey": "C",
+    "fifths": 0,
+    "provisional": false
+  },
+  {
+    "number": 487,
+    "title": "直到那日Until Then",
+    "old_number": "",
+    "file": "scores/hymn_487.musicxml",
+    "originalKey": "B♭",
+    "fifths": -2,
+    "provisional": false
+  },
+  {
+    "number": 488,
+    "title": "歡聚天家When We All Get to Heaven",
+    "old_number": "",
+    "file": "scores/hymn_488.musicxml",
+    "originalKey": "B♭",
+    "fifths": -2,
+    "provisional": false
+  },
+  {
+    "number": 489,
+    "title": "聖徒齊來Come, Come, Ye Saints",
+    "old_number": "",
+    "file": "scores/hymn_489.musicxml",
+    "originalKey": "G",
+    "fifths": 1,
+    "provisional": false
+  },
+  {
+    "number": 490,
+    "title": "天上的榮光Heavenly Sunlight",
+    "old_number": "",
+    "file": "scores/hymn_490.musicxml",
+    "originalKey": "F",
+    "fifths": -1,
+    "provisional": false
+  },
+  {
+    "number": 491,
+    "title": "這世界非我家This World Is Not My Home",
+    "old_number": "",
+    "file": "scores/hymn_491.musicxml",
+    "originalKey": "F",
+    "fifths": -1,
+    "provisional": false
+  },
+  {
+    "number": 492,
+    "title": "祈求天父Heavenly Father, to Thee We Pray",
+    "old_number": "",
+    "file": "scores/hymn_492.musicxml",
+    "originalKey": "D",
+    "fifths": 2,
+    "provisional": false
+  },
+  {
+    "number": 493,
+    "title": "到祢面前求As We Come to You in Prayer",
+    "old_number": "",
+    "file": "scores/hymn_493.musicxml",
+    "originalKey": "D♭",
+    "fifths": -5,
+    "provisional": false
+  },
+  {
+    "number": 494,
+    "title": "禮拜完畢Lord, Dismiss Us With Thy Blessing",
+    "old_number": "26",
+    "file": "scores/hymn_494.musicxml",
+    "originalKey": "C",
+    "fifths": 0,
+    "provisional": false
+  },
+  {
+    "number": 495,
+    "title": "靜穆美地Near to the Heart of God",
+    "old_number": "495",
+    "file": "scores/hymn_495.musicxml",
+    "originalKey": "D♭",
+    "fifths": -5,
+    "provisional": false
+  },
+  {
+    "number": 496,
+    "title": "平安Shalom",
+    "old_number": "",
+    "file": "scores/hymn_496.musicxml",
+    "originalKey": "F",
+    "fifths": -1,
+    "provisional": false
+  },
+  {
+    "number": 497,
+    "title": "讚美上帝Praise God, From Whom All Blessings Flow",
+    "old_number": "497",
+    "file": "scores/hymn_497.musicxml",
+    "originalKey": "G",
+    "fifths": 1,
+    "provisional": false
+  },
+  {
+    "number": 498,
+    "title": "請聽我祈求Hear Our Prayer, O Lord",
+    "old_number": "498",
+    "file": "scores/hymn_498.musicxml",
+    "originalKey": "D",
+    "fifths": 2,
+    "provisional": false
+  },
+  {
+    "number": 499,
+    "title": "全能聖天父Almighty Father",
+    "old_number": "499",
+    "file": "scores/hymn_499.musicxml",
+    "originalKey": "G",
+    "fifths": 1,
+    "provisional": false
+  },
+  {
+    "number": 500,
+    "title": "眾生皆當靜默Let All Mortal Flesh Keep Silence",
+    "old_number": "500",
+    "file": "scores/hymn_500.musicxml",
+    "originalKey": "F",
+    "fifths": -1,
+    "provisional": false
+  },
+  {
+    "number": 501,
+    "title": "主在聖殿中The Lord Is in His Holy Temple",
+    "old_number": "501",
+    "file": "scores/hymn_501.musicxml",
+    "originalKey": "D♭",
+    "fifths": -5,
+    "provisional": false
+  },
+  {
+    "number": 502,
+    "title": "榮耀頌Glory Be to the Father",
+    "old_number": "502",
+    "file": "scores/hymn_502.musicxml",
+    "originalKey": "E♭",
+    "fifths": -3,
+    "provisional": false
+  },
+  {
+    "number": 503,
+    "title": "願主賜福保護你The Lord Bless You and Keep You",
+    "old_number": "503",
+    "file": "scores/hymn_503.musicxml",
+    "originalKey": "C",
+    "fifths": 0,
+    "provisional": false
+  },
+  {
+    "number": 504,
+    "title": "散會頌Dismiss Us, Lord, With Blessing",
+    "old_number": "504",
+    "file": "scores/hymn_504.musicxml",
+    "originalKey": "C",
+    "fifths": 0,
+    "provisional": false
+  },
+  {
+    "number": 505,
+    "title": "我心頌主Bless the Lord, O My Soul",
+    "old_number": "496",
+    "file": "scores/hymn_505.musicxml",
+    "originalKey": "E",
+    "fifths": 4,
+    "provisional": false
+  },
+  {
+    "number": 506,
+    "title": "阿們 Amens",
+    "old_number": "505",
+    "file": "scores/hymn_506.musicxml",
+    "originalKey": "G / G / C / B♭ / F",
+    "fifths": 1,
+    "provisional": false
+  }
+]

@@ -3210,9 +3210,8 @@
     "file": "scores/hymn_357.musicxml",
     "originalKey": "E♭",
     "fifths": -3,
-    "provisional": true,
-    "master": "masters/hymn_357.mscz"
-  },
+    "provisional": false
+   },
   {
     "number": 358,
     "title": "十架下的禱告Prayer at the Cross",
